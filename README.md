@@ -2,8 +2,6 @@
 
 Nghiên cứu đo thời gian cần để một repository ghi nhận thêm 5, 10 hoặc 20 issue hoàn thành. Ví dụ, P80 bằng 3 tuần nghĩa là trong phân phối mô phỏng, ít nhất 80% lượt đạt đủ B issue trong vòng 3 tuần. Mức độ phù hợp của thời hạn này được đánh giá bằng kết quả quan sát sau từng mốc dự báo.
 
-[Báo cáo khoa học đã chốt](docs/report.pdf) · [Nguồn LaTeX cuối](docs/report-source.zip) · [Phương pháp 1.1](docs/research-review/protocol-1.1.md) · [Từ điển dữ liệu](docs/data_dictionary.md) · [Kiểm chứng bàn giao](verification/SUBMISSION_CHECK.md). Slide PDF do tác giả bổ sung riêng khi nộp.
-
 ## Câu hỏi nghiên cứu
 
 1. **RQ1 – Độ chính xác.** Phương pháp Monte Carlo có độ chính xác trong dự báo tiến độ như thế nào so với phương pháp trung bình lịch sử?
