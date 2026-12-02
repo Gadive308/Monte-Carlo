@@ -1,0 +1,11 @@
+{
+  "population": "observed-inventory-v1.1",
+  "lock_sha256": "2f2ce7b3e43b465bbb7b17b18b6710b38b72dafb440af9436708883b6b8a4f20",
+  "source": "F:\\Project\\qlda\\results\\graphql-qa\\9a8c5afa89c041be89be4f14d701c11c\\backup.sqlite",
+  "source_sha256": "a5b9bfdbe18a6d26b9d2a858b4ebe158ece32398cc4bef448954f5e2cd3dc62f",
+  "files": {
+    "events.csv": "390045ccf0b989e284d354c3ac53cb13f7c9eff247233aea5aa08c52fda70ffa",
+    "weekly.csv": "8fb0e03ff1f3d658c9b152c13ddbdd8cb5f47d3f3e266ed9b7a37e5c9dfeca58",
+    "coverage-impact.json": "06c6a7b0b6ab84b8c39af35138f8c8fb1ae96584811db62d3f5d6e5d10d65309"
+  }
+}

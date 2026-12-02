@@ -1,0 +1,7 @@
+repo,issues,events,ClosedEvent,ReopenedEvent,TransferredEvent,duplicate,null_reason,with_transfer,without_transfer,candidate,old_candidates,outside_full_weeks,anchored,unknown_repo,uncertain_first,unknown_reason,duplicate_conflict,ambiguous_timestamp,verified_weeks
+matplotlib/matplotlib,10628,11068,10500,568,0,15,0,0,10628,1138,400,2,4,1134,0,0,0,21,0
+numpy/numpy,13005,12210,11828,373,9,11,0,9,12996,1497,370,4,7,1490,0,0,0,29,0
+pandas-dev/pandas,27094,28165,27032,1132,1,24,0,1,27093,3333,1122,2,12,3321,0,0,0,4,0
+scikit-learn/scikit-learn,11316,10996,10527,469,0,4,0,0,11316,1267,298,1,3,1264,0,0,0,1,0
+scipy/scipy,10521,10424,10004,413,7,5,0,7,10514,1395,345,5,17,1378,0,0,0,20,0
+sympy/sympy,13401,6773,6407,363,3,2,0,3,13398,710,181,2,9,701,0,0,0,10,0

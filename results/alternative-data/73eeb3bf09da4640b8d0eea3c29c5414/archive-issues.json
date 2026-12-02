@@ -1,0 +1,1923 @@
+[
+  {
+    "event_id": "34495359425",
+    "repo": {
+      "id": 717173495,
+      "name": "tom-ai/session-musician-sd",
+      "url": "https://api.github.com/repos/tom-ai/session-musician-sd"
+    },
+    "utc": "2024-01-01T00:00:00Z",
+    "action": "closed",
+    "issue_id": 2024883490,
+    "number": 10,
+    "issue_created": "2023-12-04T22:30:39Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495359441",
+    "repo": {
+      "id": 40765298,
+      "name": "MegaMek/megamek",
+      "url": "https://api.github.com/repos/MegaMek/megamek"
+    },
+    "utc": "2024-01-01T00:00:01Z",
+    "action": "opened",
+    "issue_id": 2061193970,
+    "number": 4991,
+    "issue_created": "2023-12-31T23:59:59Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495359712",
+    "repo": {
+      "id": 737411917,
+      "name": "stephaniewynn/Ms.Stevie",
+      "url": "https://api.github.com/repos/stephaniewynn/Ms.Stevie"
+    },
+    "utc": "2024-01-01T00:00:03Z",
+    "action": "opened",
+    "issue_id": 2061193976,
+    "number": 1,
+    "issue_created": "2024-01-01T00:00:01Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495360601",
+    "repo": {
+      "id": 659308589,
+      "name": "sap-tutorials/btp-onboarding",
+      "url": "https://api.github.com/repos/sap-tutorials/btp-onboarding"
+    },
+    "utc": "2024-01-01T00:00:07Z",
+    "action": "opened",
+    "issue_id": 2061194016,
+    "number": 9810,
+    "issue_created": "2024-01-01T00:00:05Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495360625",
+    "repo": {
+      "id": 367487693,
+      "name": "hupratt/upptime",
+      "url": "https://api.github.com/repos/hupratt/upptime"
+    },
+    "utc": "2024-01-01T00:00:07Z",
+    "action": "closed",
+    "issue_id": 2061192569,
+    "number": 1295,
+    "issue_created": "2023-12-31T23:49:31Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495360867",
+    "repo": {
+      "id": 117948953,
+      "name": "Atmosphere-NX/Atmosphere",
+      "url": "https://api.github.com/repos/Atmosphere-NX/Atmosphere"
+    },
+    "utc": "2024-01-01T00:00:08Z",
+    "action": "closed",
+    "issue_id": 2061193866,
+    "number": 2261,
+    "issue_created": "2023-12-31T23:59:06Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495360879",
+    "repo": {
+      "id": 656067195,
+      "name": "kinjalsoftnoesis/Test",
+      "url": "https://api.github.com/repos/kinjalsoftnoesis/Test"
+    },
+    "utc": "2024-01-01T00:00:08Z",
+    "action": "opened",
+    "issue_id": 2061194037,
+    "number": 113259,
+    "issue_created": "2024-01-01T00:00:07Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495361100",
+    "repo": {
+      "id": 733258937,
+      "name": "nikhilnair31/MIA-App",
+      "url": "https://api.github.com/repos/nikhilnair31/MIA-App"
+    },
+    "utc": "2024-01-01T00:00:09Z",
+    "action": "opened",
+    "issue_id": 2061194048,
+    "number": 9,
+    "issue_created": "2024-01-01T00:00:08Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495361149",
+    "repo": {
+      "id": 659308589,
+      "name": "sap-tutorials/btp-onboarding",
+      "url": "https://api.github.com/repos/sap-tutorials/btp-onboarding"
+    },
+    "utc": "2024-01-01T00:00:09Z",
+    "action": "opened",
+    "issue_id": 2061194044,
+    "number": 9811,
+    "issue_created": "2024-01-01T00:00:08Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495361334",
+    "repo": {
+      "id": 572757568,
+      "name": "simon2871/fs-websitemonitor",
+      "url": "https://api.github.com/repos/simon2871/fs-websitemonitor"
+    },
+    "utc": "2024-01-01T00:00:10Z",
+    "action": "opened",
+    "issue_id": 2061194052,
+    "number": 878,
+    "issue_created": "2024-01-01T00:00:08Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495361382",
+    "repo": {
+      "id": 357777833,
+      "name": "LeeKyungwook/get-arxiv-noti",
+      "url": "https://api.github.com/repos/LeeKyungwook/get-arxiv-noti"
+    },
+    "utc": "2024-01-01T00:00:10Z",
+    "action": "opened",
+    "issue_id": 2061194055,
+    "number": 911,
+    "issue_created": "2024-01-01T00:00:09Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495361416",
+    "repo": {
+      "id": 73627890,
+      "name": "ModOrganizer2/modorganizer",
+      "url": "https://api.github.com/repos/ModOrganizer2/modorganizer"
+    },
+    "utc": "2024-01-01T00:00:11Z",
+    "action": "opened",
+    "issue_id": 2061194060,
+    "number": 1964,
+    "issue_created": "2024-01-01T00:00:09Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495361454",
+    "repo": {
+      "id": 737652045,
+      "name": "meghachi/LeetCodePractice",
+      "url": "https://api.github.com/repos/meghachi/LeetCodePractice"
+    },
+    "utc": "2024-01-01T00:00:11Z",
+    "action": "opened",
+    "issue_id": 2061194057,
+    "number": 2,
+    "issue_created": "2024-01-01T00:00:09Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495361463",
+    "repo": {
+      "id": 659308589,
+      "name": "sap-tutorials/btp-onboarding",
+      "url": "https://api.github.com/repos/sap-tutorials/btp-onboarding"
+    },
+    "utc": "2024-01-01T00:00:11Z",
+    "action": "opened",
+    "issue_id": 2061194065,
+    "number": 9812,
+    "issue_created": "2024-01-01T00:00:10Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495362160",
+    "repo": {
+      "id": 595956327,
+      "name": "woowabros/nestjs-library-crud",
+      "url": "https://api.github.com/repos/woowabros/nestjs-library-crud"
+    },
+    "utc": "2024-01-01T00:00:16Z",
+    "action": "closed",
+    "issue_id": 2038499539,
+    "number": 383,
+    "issue_created": "2023-12-12T20:26:11Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495362294",
+    "repo": {
+      "id": 702006516,
+      "name": "NehalDamania/becpl-uptime",
+      "url": "https://api.github.com/repos/NehalDamania/becpl-uptime"
+    },
+    "utc": "2024-01-01T00:00:17Z",
+    "action": "opened",
+    "issue_id": 2061194089,
+    "number": 4220,
+    "issue_created": "2024-01-01T00:00:15Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495362476",
+    "repo": {
+      "id": 530046093,
+      "name": "DragonsPlusMinecraft/CreateEnchantmentIndustry",
+      "url": "https://api.github.com/repos/DragonsPlusMinecraft/CreateEnchantmentIndustry"
+    },
+    "utc": "2024-01-01T00:00:18Z",
+    "action": "opened",
+    "issue_id": 2061194099,
+    "number": 137,
+    "issue_created": "2024-01-01T00:00:17Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495362684",
+    "repo": {
+      "id": 627662199,
+      "name": "Fancy-Mumble/FancyMumbleV2",
+      "url": "https://api.github.com/repos/Fancy-Mumble/FancyMumbleV2"
+    },
+    "utc": "2024-01-01T00:00:20Z",
+    "action": "opened",
+    "issue_id": 2061194107,
+    "number": 79,
+    "issue_created": "2024-01-01T00:00:19Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495362819",
+    "repo": {
+      "id": 519866686,
+      "name": "adam-on-the-internet/dsm-webscrape",
+      "url": "https://api.github.com/repos/adam-on-the-internet/dsm-webscrape"
+    },
+    "utc": "2024-01-01T00:00:21Z",
+    "action": "opened",
+    "issue_id": 2061194110,
+    "number": 515,
+    "issue_created": "2024-01-01T00:00:19Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495362991",
+    "repo": {
+      "id": 83878269,
+      "name": "iterative/dvc",
+      "url": "https://api.github.com/repos/iterative/dvc"
+    },
+    "utc": "2024-01-01T00:00:22Z",
+    "action": "opened",
+    "issue_id": 2061194116,
+    "number": 10211,
+    "issue_created": "2024-01-01T00:00:21Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495363033",
+    "repo": {
+      "id": 697155366,
+      "name": "TE-Group/Upptime",
+      "url": "https://api.github.com/repos/TE-Group/Upptime"
+    },
+    "utc": "2024-01-01T00:00:23Z",
+    "action": "closed",
+    "issue_id": 2061191851,
+    "number": 3309,
+    "issue_created": "2023-12-31T23:44:05Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495363208",
+    "repo": {
+      "id": 691692649,
+      "name": "SlightlySimple/FNF-Restructure-Engine",
+      "url": "https://api.github.com/repos/SlightlySimple/FNF-Restructure-Engine"
+    },
+    "utc": "2024-01-01T00:00:24Z",
+    "action": "closed",
+    "issue_id": 2051658634,
+    "number": 6,
+    "issue_created": "2023-12-21T04:14:45Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495364189",
+    "repo": {
+      "id": 669927807,
+      "name": "Evavic44/victoreke.com",
+      "url": "https://api.github.com/repos/Evavic44/victoreke.com"
+    },
+    "utc": "2024-01-01T00:00:32Z",
+    "action": "closed",
+    "issue_id": 1952680956,
+    "number": 59,
+    "issue_created": "2023-10-19T16:46:13Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495364501",
+    "repo": {
+      "id": 19047649,
+      "name": "rusefi/rusefi",
+      "url": "https://api.github.com/repos/rusefi/rusefi"
+    },
+    "utc": "2024-01-01T00:00:35Z",
+    "action": "closed",
+    "issue_id": 2060921270,
+    "number": 5842,
+    "issue_created": "2023-12-31T03:07:12Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495365797",
+    "repo": {
+      "id": 297455522,
+      "name": "Shopify/shopify-api-js",
+      "url": "https://api.github.com/repos/Shopify/shopify-api-js"
+    },
+    "utc": "2024-01-01T00:00:45Z",
+    "action": "opened",
+    "issue_id": 2061194250,
+    "number": 1117,
+    "issue_created": "2024-01-01T00:00:43Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495366581",
+    "repo": {
+      "id": 704237403,
+      "name": "Cachiman/Cachimanboutique--api-js",
+      "url": "https://api.github.com/repos/Cachiman/Cachimanboutique--api-js"
+    },
+    "utc": "2024-01-01T00:00:52Z",
+    "action": "opened",
+    "issue_id": 2061194288,
+    "number": 3,
+    "issue_created": "2024-01-01T00:00:50Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495366761",
+    "repo": {
+      "id": 123697592,
+      "name": "ory/docs",
+      "url": "https://api.github.com/repos/ory/docs"
+    },
+    "utc": "2024-01-01T00:00:53Z",
+    "action": "closed",
+    "issue_id": 1471083505,
+    "number": 1110,
+    "issue_created": "2022-12-01T10:42:46Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495366876",
+    "repo": {
+      "id": 123697592,
+      "name": "ory/docs",
+      "url": "https://api.github.com/repos/ory/docs"
+    },
+    "utc": "2024-01-01T00:00:54Z",
+    "action": "closed",
+    "issue_id": 1461656406,
+    "number": 1094,
+    "issue_created": "2022-11-23T12:18:52Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495367054",
+    "repo": {
+      "id": 662497125,
+      "name": "qallen028/nitter-instances",
+      "url": "https://api.github.com/repos/qallen028/nitter-instances"
+    },
+    "utc": "2024-01-01T00:00:56Z",
+    "action": "opened",
+    "issue_id": 2061194316,
+    "number": 14568,
+    "issue_created": "2024-01-01T00:00:54Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495367206",
+    "repo": {
+      "id": 719599178,
+      "name": "SimaAppSaasDemoOrg/calcite",
+      "url": "https://api.github.com/repos/SimaAppSaasDemoOrg/calcite"
+    },
+    "utc": "2024-01-01T00:00:57Z",
+    "action": "opened",
+    "issue_id": 2061194323,
+    "number": 76,
+    "issue_created": "2024-01-01T00:00:55Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495368601",
+    "repo": {
+      "id": 627662199,
+      "name": "Fancy-Mumble/FancyMumbleV2",
+      "url": "https://api.github.com/repos/Fancy-Mumble/FancyMumbleV2"
+    },
+    "utc": "2024-01-01T00:01:10Z",
+    "action": "opened",
+    "issue_id": 2061194384,
+    "number": 80,
+    "issue_created": "2024-01-01T00:01:09Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495368639",
+    "repo": {
+      "id": 633754336,
+      "name": "coatlessali/UltraNix",
+      "url": "https://api.github.com/repos/coatlessali/UltraNix"
+    },
+    "utc": "2024-01-01T00:01:10Z",
+    "action": "opened",
+    "issue_id": 2061194386,
+    "number": 11,
+    "issue_created": "2024-01-01T00:01:09Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495368778",
+    "repo": {
+      "id": 200236400,
+      "name": "Marco-Sulla/python-frozendict",
+      "url": "https://api.github.com/repos/Marco-Sulla/python-frozendict"
+    },
+    "utc": "2024-01-01T00:01:12Z",
+    "action": "closed",
+    "issue_id": 989852631,
+    "number": 30,
+    "issue_created": "2021-09-07T10:49:53Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495368927",
+    "repo": {
+      "id": 613096580,
+      "name": "CodingBull-dev/Story-Bot",
+      "url": "https://api.github.com/repos/CodingBull-dev/Story-Bot"
+    },
+    "utc": "2024-01-01T00:01:13Z",
+    "action": "opened",
+    "issue_id": 2061194396,
+    "number": 222,
+    "issue_created": "2024-01-01T00:01:11Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495369090",
+    "repo": {
+      "id": 485379314,
+      "name": "stonith404/pingvin-share",
+      "url": "https://api.github.com/repos/stonith404/pingvin-share"
+    },
+    "utc": "2024-01-01T00:01:15Z",
+    "action": "closed",
+    "issue_id": 1963706274,
+    "number": 299,
+    "issue_created": "2023-10-26T14:27:13Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495369117",
+    "repo": {
+      "id": 383658453,
+      "name": "Sulstice/Uptime-Cheminformatics",
+      "url": "https://api.github.com/repos/Sulstice/Uptime-Cheminformatics"
+    },
+    "utc": "2024-01-01T00:01:15Z",
+    "action": "closed",
+    "issue_id": 2061192958,
+    "number": 34225,
+    "issue_created": "2023-12-31T23:52:30Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495369247",
+    "repo": {
+      "id": 494661701,
+      "name": "twocanoes/xcreds",
+      "url": "https://api.github.com/repos/twocanoes/xcreds"
+    },
+    "utc": "2024-01-01T00:01:16Z",
+    "action": "closed",
+    "issue_id": 2036849090,
+    "number": 126,
+    "issue_created": "2023-12-12T02:17:32Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495369491",
+    "repo": {
+      "id": 275907758,
+      "name": "EngFlow/example",
+      "url": "https://api.github.com/repos/EngFlow/example"
+    },
+    "utc": "2024-01-01T00:01:18Z",
+    "action": "opened",
+    "issue_id": 2061194428,
+    "number": 282,
+    "issue_created": "2024-01-01T00:01:16Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495369725",
+    "repo": {
+      "id": 591509939,
+      "name": "jurialmunkey/skin.arctic.fuse",
+      "url": "https://api.github.com/repos/jurialmunkey/skin.arctic.fuse"
+    },
+    "utc": "2024-01-01T00:01:20Z",
+    "action": "closed",
+    "issue_id": 2061027064,
+    "number": 375,
+    "issue_created": "2023-12-31T11:18:24Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495371050",
+    "repo": {
+      "id": 737466186,
+      "name": "canon0826/furima-39903",
+      "url": "https://api.github.com/repos/canon0826/furima-39903"
+    },
+    "utc": "2024-01-01T00:01:32Z",
+    "action": "opened",
+    "issue_id": 2061194492,
+    "number": 12,
+    "issue_created": "2024-01-01T00:01:30Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495371090",
+    "repo": {
+      "id": 680656377,
+      "name": "Kevin-Kwan/portfolio-nextjs",
+      "url": "https://api.github.com/repos/Kevin-Kwan/portfolio-nextjs"
+    },
+    "utc": "2024-01-01T00:01:32Z",
+    "action": "opened",
+    "issue_id": 2061194494,
+    "number": 15,
+    "issue_created": "2024-01-01T00:01:30Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495371103",
+    "repo": {
+      "id": 434010959,
+      "name": "ccris02/1KV_API",
+      "url": "https://api.github.com/repos/ccris02/1KV_API"
+    },
+    "utc": "2024-01-01T00:01:32Z",
+    "action": "opened",
+    "issue_id": 2061194496,
+    "number": 26919,
+    "issue_created": "2024-01-01T00:01:31Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495371266",
+    "repo": {
+      "id": 311576601,
+      "name": "quicoto/workout-tracker",
+      "url": "https://api.github.com/repos/quicoto/workout-tracker"
+    },
+    "utc": "2024-01-01T00:01:34Z",
+    "action": "closed",
+    "issue_id": 2060968374,
+    "number": 6,
+    "issue_created": "2023-12-31T07:17:09Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495371312",
+    "repo": {
+      "id": 434010959,
+      "name": "ccris02/1KV_API",
+      "url": "https://api.github.com/repos/ccris02/1KV_API"
+    },
+    "utc": "2024-01-01T00:01:34Z",
+    "action": "opened",
+    "issue_id": 2061194507,
+    "number": 26920,
+    "issue_created": "2024-01-01T00:01:33Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495371583",
+    "repo": {
+      "id": 434010959,
+      "name": "ccris02/1KV_API",
+      "url": "https://api.github.com/repos/ccris02/1KV_API"
+    },
+    "utc": "2024-01-01T00:01:37Z",
+    "action": "opened",
+    "issue_id": 2061194521,
+    "number": 26921,
+    "issue_created": "2024-01-01T00:01:35Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495371742",
+    "repo": {
+      "id": 434010959,
+      "name": "ccris02/1KV_API",
+      "url": "https://api.github.com/repos/ccris02/1KV_API"
+    },
+    "utc": "2024-01-01T00:01:38Z",
+    "action": "opened",
+    "issue_id": 2061194537,
+    "number": 26922,
+    "issue_created": "2024-01-01T00:01:37Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495371981",
+    "repo": {
+      "id": 434010959,
+      "name": "ccris02/1KV_API",
+      "url": "https://api.github.com/repos/ccris02/1KV_API"
+    },
+    "utc": "2024-01-01T00:01:40Z",
+    "action": "opened",
+    "issue_id": 2061194550,
+    "number": 26923,
+    "issue_created": "2024-01-01T00:01:39Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495372241",
+    "repo": {
+      "id": 434010959,
+      "name": "ccris02/1KV_API",
+      "url": "https://api.github.com/repos/ccris02/1KV_API"
+    },
+    "utc": "2024-01-01T00:01:43Z",
+    "action": "opened",
+    "issue_id": 2061194565,
+    "number": 26924,
+    "issue_created": "2024-01-01T00:01:41Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495372335",
+    "repo": {
+      "id": 367071578,
+      "name": "pikfarm/PikfarmStatus",
+      "url": "https://api.github.com/repos/pikfarm/PikfarmStatus"
+    },
+    "utc": "2024-01-01T00:01:43Z",
+    "action": "opened",
+    "issue_id": 2061194571,
+    "number": 2322,
+    "issue_created": "2024-01-01T00:01:41Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495372831",
+    "repo": {
+      "id": 531179066,
+      "name": "kartelj/rils-rols",
+      "url": "https://api.github.com/repos/kartelj/rils-rols"
+    },
+    "utc": "2024-01-01T00:01:48Z",
+    "action": "opened",
+    "issue_id": 2061194609,
+    "number": 3,
+    "issue_created": "2024-01-01T00:01:46Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495372833",
+    "repo": {
+      "id": 613096580,
+      "name": "CodingBull-dev/Story-Bot",
+      "url": "https://api.github.com/repos/CodingBull-dev/Story-Bot"
+    },
+    "utc": "2024-01-01T00:01:48Z",
+    "action": "closed",
+    "issue_id": 2061194396,
+    "number": 222,
+    "issue_created": "2024-01-01T00:01:11Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495372844",
+    "repo": {
+      "id": 292541490,
+      "name": "gloeyisk/universal-gms-doze",
+      "url": "https://api.github.com/repos/gloeyisk/universal-gms-doze"
+    },
+    "utc": "2024-01-01T00:01:48Z",
+    "action": "opened",
+    "issue_id": 2061194613,
+    "number": 52,
+    "issue_created": "2024-01-01T00:01:47Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495373157",
+    "repo": {
+      "id": 703189355,
+      "name": "podaboutlist/linkfix-for-discord",
+      "url": "https://api.github.com/repos/podaboutlist/linkfix-for-discord"
+    },
+    "utc": "2024-01-01T00:01:51Z",
+    "action": "opened",
+    "issue_id": 2061194628,
+    "number": 34,
+    "issue_created": "2024-01-01T00:01:49Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495373273",
+    "repo": {
+      "id": 387389514,
+      "name": "SIRMaxis/uptime-robot",
+      "url": "https://api.github.com/repos/SIRMaxis/uptime-robot"
+    },
+    "utc": "2024-01-01T00:01:52Z",
+    "action": "opened",
+    "issue_id": 2061194638,
+    "number": 10720,
+    "issue_created": "2024-01-01T00:01:51Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495373400",
+    "repo": {
+      "id": 56667109,
+      "name": "ICIJ/datashare",
+      "url": "https://api.github.com/repos/ICIJ/datashare"
+    },
+    "utc": "2024-01-01T00:01:53Z",
+    "action": "closed",
+    "issue_id": 1734051615,
+    "number": 1071,
+    "issue_created": "2023-05-31T11:57:02Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495373406",
+    "repo": {
+      "id": 87228090,
+      "name": "aws/aws-sdk-js-v3",
+      "url": "https://api.github.com/repos/aws/aws-sdk-js-v3"
+    },
+    "utc": "2024-01-01T00:01:53Z",
+    "action": "closed",
+    "issue_id": 1497189916,
+    "number": 4288,
+    "issue_created": "2022-12-14T18:41:04Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495373710",
+    "repo": {
+      "id": 87228090,
+      "name": "aws/aws-sdk-js-v3",
+      "url": "https://api.github.com/repos/aws/aws-sdk-js-v3"
+    },
+    "utc": "2024-01-01T00:01:56Z",
+    "action": "closed",
+    "issue_id": 2039452886,
+    "number": 5577,
+    "issue_created": "2023-12-13T10:55:13Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495373847",
+    "repo": {
+      "id": 31276733,
+      "name": "hirschmann/nbfc",
+      "url": "https://api.github.com/repos/hirschmann/nbfc"
+    },
+    "utc": "2024-01-01T00:01:57Z",
+    "action": "closed",
+    "issue_id": 1775016080,
+    "number": 1350,
+    "issue_created": "2023-06-26T15:09:27Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495374032",
+    "repo": {
+      "id": 129436456,
+      "name": "openshift/console",
+      "url": "https://api.github.com/repos/openshift/console"
+    },
+    "utc": "2024-01-01T00:01:59Z",
+    "action": "closed",
+    "issue_id": 1549094850,
+    "number": 12448,
+    "issue_created": "2023-01-19T12:52:19Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495374117",
+    "repo": {
+      "id": 709906153,
+      "name": "ratgdo/homekit-ratgdo",
+      "url": "https://api.github.com/repos/ratgdo/homekit-ratgdo"
+    },
+    "utc": "2024-01-01T00:02:00Z",
+    "action": "opened",
+    "issue_id": 2061194701,
+    "number": 68,
+    "issue_created": "2024-01-01T00:01:59Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495374231",
+    "repo": {
+      "id": 276344912,
+      "name": "ndxbn/ndxbn",
+      "url": "https://api.github.com/repos/ndxbn/ndxbn"
+    },
+    "utc": "2024-01-01T00:02:01Z",
+    "action": "opened",
+    "issue_id": 2061194694,
+    "number": 1955,
+    "issue_created": "2024-01-01T00:01:58Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495374349",
+    "repo": {
+      "id": 733258937,
+      "name": "nikhilnair31/MIA-App",
+      "url": "https://api.github.com/repos/nikhilnair31/MIA-App"
+    },
+    "utc": "2024-01-01T00:02:02Z",
+    "action": "opened",
+    "issue_id": 2061194714,
+    "number": 10,
+    "issue_created": "2024-01-01T00:02:00Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495374392",
+    "repo": {
+      "id": 286818960,
+      "name": "openshift/sandboxed-containers-operator",
+      "url": "https://api.github.com/repos/openshift/sandboxed-containers-operator"
+    },
+    "utc": "2024-01-01T00:02:02Z",
+    "action": "closed",
+    "issue_id": 1833064618,
+    "number": 336,
+    "issue_created": "2023-08-02T12:12:22Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495374396",
+    "repo": {
+      "id": 656067195,
+      "name": "kinjalsoftnoesis/Test",
+      "url": "https://api.github.com/repos/kinjalsoftnoesis/Test"
+    },
+    "utc": "2024-01-01T00:02:02Z",
+    "action": "opened",
+    "issue_id": 2061194717,
+    "number": 113260,
+    "issue_created": "2024-01-01T00:02:01Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495374797",
+    "repo": {
+      "id": 685213019,
+      "name": "dt-dtran/discord-clone",
+      "url": "https://api.github.com/repos/dt-dtran/discord-clone"
+    },
+    "utc": "2024-01-01T00:02:05Z",
+    "action": "closed",
+    "issue_id": 2061164284,
+    "number": 68,
+    "issue_created": "2023-12-31T20:41:11Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495374802",
+    "repo": {
+      "id": 737654738,
+      "name": "mend-gh-automation/6513015_27",
+      "url": "https://api.github.com/repos/mend-gh-automation/6513015_27"
+    },
+    "utc": "2024-01-01T00:02:05Z",
+    "action": "opened",
+    "issue_id": 2061194728,
+    "number": 3,
+    "issue_created": "2024-01-01T00:02:03Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495375268",
+    "repo": {
+      "id": 286818960,
+      "name": "openshift/sandboxed-containers-operator",
+      "url": "https://api.github.com/repos/openshift/sandboxed-containers-operator"
+    },
+    "utc": "2024-01-01T00:02:09Z",
+    "action": "closed",
+    "issue_id": 1833380741,
+    "number": 337,
+    "issue_created": "2023-08-02T15:12:00Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495375283",
+    "repo": {
+      "id": 729505610,
+      "name": "medinmujkovic/QuickDine-RestaurantApp",
+      "url": "https://api.github.com/repos/medinmujkovic/QuickDine-RestaurantApp"
+    },
+    "utc": "2024-01-01T00:02:09Z",
+    "action": "opened",
+    "issue_id": 2061194753,
+    "number": 24,
+    "issue_created": "2024-01-01T00:02:07Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495375446",
+    "repo": {
+      "id": 21740844,
+      "name": "openshift/openshift-docs",
+      "url": "https://api.github.com/repos/openshift/openshift-docs"
+    },
+    "utc": "2024-01-01T00:02:10Z",
+    "action": "closed",
+    "issue_id": 1833395085,
+    "number": 63054,
+    "issue_created": "2023-08-02T15:20:13Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495375780",
+    "repo": {
+      "id": 737440076,
+      "name": "Arch881010/Arch881010-Repo-Bot",
+      "url": "https://api.github.com/repos/Arch881010/Arch881010-Repo-Bot"
+    },
+    "utc": "2024-01-01T00:02:13Z",
+    "action": "closed",
+    "issue_id": 2061192775,
+    "number": 3,
+    "issue_created": "2023-12-31T23:51:07Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495375802",
+    "repo": {
+      "id": 735955020,
+      "name": "prgrms-fe-devcourse/FEDC5_Bakers101_changyu",
+      "url": "https://api.github.com/repos/prgrms-fe-devcourse/FEDC5_Bakers101_changyu"
+    },
+    "utc": "2024-01-01T00:02:13Z",
+    "action": "opened",
+    "issue_id": 2061194784,
+    "number": 11,
+    "issue_created": "2024-01-01T00:02:12Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495376095",
+    "repo": {
+      "id": 367071578,
+      "name": "pikfarm/PikfarmStatus",
+      "url": "https://api.github.com/repos/pikfarm/PikfarmStatus"
+    },
+    "utc": "2024-01-01T00:02:16Z",
+    "action": "opened",
+    "issue_id": 2061194794,
+    "number": 2323,
+    "issue_created": "2024-01-01T00:02:14Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495376459",
+    "repo": {
+      "id": 42976210,
+      "name": "star-history/star-history",
+      "url": "https://api.github.com/repos/star-history/star-history"
+    },
+    "utc": "2024-01-01T00:02:19Z",
+    "action": "opened",
+    "issue_id": 2061194817,
+    "number": 376,
+    "issue_created": "2024-01-01T00:02:18Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495376582",
+    "repo": {
+      "id": 554140954,
+      "name": "FCL-Team/FoldCraftLauncher",
+      "url": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher"
+    },
+    "utc": "2024-01-01T00:02:20Z",
+    "action": "opened",
+    "issue_id": 2061194823,
+    "number": 177,
+    "issue_created": "2024-01-01T00:02:19Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495376827",
+    "repo": {
+      "id": 83719780,
+      "name": "nvda-es/TeleNVDA",
+      "url": "https://api.github.com/repos/nvda-es/TeleNVDA"
+    },
+    "utc": "2024-01-01T00:02:23Z",
+    "action": "closed",
+    "issue_id": 2042744527,
+    "number": 31,
+    "issue_created": "2023-12-15T01:33:03Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495377145",
+    "repo": {
+      "id": 699657357,
+      "name": "ConnRaus/ConsoleSimulator",
+      "url": "https://api.github.com/repos/ConnRaus/ConsoleSimulator"
+    },
+    "utc": "2024-01-01T00:02:25Z",
+    "action": "closed",
+    "issue_id": 2061193882,
+    "number": 4,
+    "issue_created": "2023-12-31T23:59:20Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495377314",
+    "repo": {
+      "id": 685213019,
+      "name": "dt-dtran/discord-clone",
+      "url": "https://api.github.com/repos/dt-dtran/discord-clone"
+    },
+    "utc": "2024-01-01T00:02:27Z",
+    "action": "opened",
+    "issue_id": 2061194857,
+    "number": 70,
+    "issue_created": "2024-01-01T00:02:26Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495377590",
+    "repo": {
+      "id": 858127,
+      "name": "pandas-dev/pandas",
+      "url": "https://api.github.com/repos/pandas-dev/pandas"
+    },
+    "utc": "2024-01-01T00:02:30Z",
+    "action": "closed",
+    "issue_id": 2061071091,
+    "number": 56690,
+    "issue_created": "2023-12-31T14:06:49Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495378494",
+    "repo": {
+      "id": 135321861,
+      "name": "ory/kratos",
+      "url": "https://api.github.com/repos/ory/kratos"
+    },
+    "utc": "2024-01-01T00:02:38Z",
+    "action": "closed",
+    "issue_id": 1471295889,
+    "number": 2920,
+    "issue_created": "2022-12-01T13:11:05Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495378600",
+    "repo": {
+      "id": 75024875,
+      "name": "Hekili/hekili",
+      "url": "https://api.github.com/repos/Hekili/hekili"
+    },
+    "utc": "2024-01-01T00:02:39Z",
+    "action": "closed",
+    "issue_id": 2061169650,
+    "number": 3099,
+    "issue_created": "2023-12-31T21:15:47Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "not_planned",
+    "pr": false
+  },
+  {
+    "event_id": "34495378655",
+    "repo": {
+      "id": 137318086,
+      "name": "marlam/msmtp",
+      "url": "https://api.github.com/repos/marlam/msmtp"
+    },
+    "utc": "2024-01-01T00:02:40Z",
+    "action": "opened",
+    "issue_id": 2061194943,
+    "number": 141,
+    "issue_created": "2024-01-01T00:02:39Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495378826",
+    "repo": {
+      "id": 685213019,
+      "name": "dt-dtran/discord-clone",
+      "url": "https://api.github.com/repos/dt-dtran/discord-clone"
+    },
+    "utc": "2024-01-01T00:02:41Z",
+    "action": "opened",
+    "issue_id": 2061194947,
+    "number": 71,
+    "issue_created": "2024-01-01T00:02:40Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495379141",
+    "repo": {
+      "id": 603187198,
+      "name": "Mid0aria/owofarmbot",
+      "url": "https://api.github.com/repos/Mid0aria/owofarmbot"
+    },
+    "utc": "2024-01-01T00:02:44Z",
+    "action": "opened",
+    "issue_id": 2061194968,
+    "number": 86,
+    "issue_created": "2024-01-01T00:02:43Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495379146",
+    "repo": {
+      "id": 246634306,
+      "name": "pytorch/TensorRT",
+      "url": "https://api.github.com/repos/pytorch/TensorRT"
+    },
+    "utc": "2024-01-01T00:02:44Z",
+    "action": "closed",
+    "issue_id": 1909208839,
+    "number": 2338,
+    "issue_created": "2023-09-22T16:31:18Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495379164",
+    "repo": {
+      "id": 494661701,
+      "name": "twocanoes/xcreds",
+      "url": "https://api.github.com/repos/twocanoes/xcreds"
+    },
+    "utc": "2024-01-01T00:02:45Z",
+    "action": "closed",
+    "issue_id": 2049747760,
+    "number": 138,
+    "issue_created": "2023-12-20T02:59:06Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495379217",
+    "repo": {
+      "id": 246634306,
+      "name": "pytorch/TensorRT",
+      "url": "https://api.github.com/repos/pytorch/TensorRT"
+    },
+    "utc": "2024-01-01T00:02:45Z",
+    "action": "closed",
+    "issue_id": 1906338946,
+    "number": 2335,
+    "issue_created": "2023-09-21T07:50:12Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495379241",
+    "repo": {
+      "id": 599922289,
+      "name": "NotJoeMartinez/chess-insights",
+      "url": "https://api.github.com/repos/NotJoeMartinez/chess-insights"
+    },
+    "utc": "2024-01-01T00:02:45Z",
+    "action": "closed",
+    "issue_id": 1774559208,
+    "number": 9,
+    "issue_created": "2023-06-26T11:25:55Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495379301",
+    "repo": {
+      "id": 246634306,
+      "name": "pytorch/TensorRT",
+      "url": "https://api.github.com/repos/pytorch/TensorRT"
+    },
+    "utc": "2024-01-01T00:02:46Z",
+    "action": "closed",
+    "issue_id": 1906329176,
+    "number": 2334,
+    "issue_created": "2023-09-21T07:43:55Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495379377",
+    "repo": {
+      "id": 246634306,
+      "name": "pytorch/TensorRT",
+      "url": "https://api.github.com/repos/pytorch/TensorRT"
+    },
+    "utc": "2024-01-01T00:02:47Z",
+    "action": "closed",
+    "issue_id": 1896152856,
+    "number": 2318,
+    "issue_created": "2023-09-14T09:30:20Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495379669",
+    "repo": {
+      "id": 367071578,
+      "name": "pikfarm/PikfarmStatus",
+      "url": "https://api.github.com/repos/pikfarm/PikfarmStatus"
+    },
+    "utc": "2024-01-01T00:02:49Z",
+    "action": "opened",
+    "issue_id": 2061195001,
+    "number": 2324,
+    "issue_created": "2024-01-01T00:02:47Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495380025",
+    "repo": {
+      "id": 367071578,
+      "name": "pikfarm/PikfarmStatus",
+      "url": "https://api.github.com/repos/pikfarm/PikfarmStatus"
+    },
+    "utc": "2024-01-01T00:02:52Z",
+    "action": "closed",
+    "issue_id": 2061192600,
+    "number": 2321,
+    "issue_created": "2023-12-31T23:49:42Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495380995",
+    "repo": {
+      "id": 168555392,
+      "name": "praydog/REFramework",
+      "url": "https://api.github.com/repos/praydog/REFramework"
+    },
+    "utc": "2024-01-01T00:03:01Z",
+    "action": "closed",
+    "issue_id": 2061192713,
+    "number": 966,
+    "issue_created": "2023-12-31T23:50:36Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495381040",
+    "repo": {
+      "id": 434591591,
+      "name": "libredirect/browser_extension",
+      "url": "https://api.github.com/repos/libredirect/browser_extension"
+    },
+    "utc": "2024-01-01T00:03:01Z",
+    "action": "closed",
+    "issue_id": 2060836787,
+    "number": 876,
+    "issue_created": "2023-12-30T19:35:52Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495381577",
+    "repo": {
+      "id": 8514,
+      "name": "rails/rails",
+      "url": "https://api.github.com/repos/rails/rails"
+    },
+    "utc": "2024-01-01T00:03:06Z",
+    "action": "closed",
+    "issue_id": 2061109025,
+    "number": 50504,
+    "issue_created": "2023-12-31T16:22:43Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "not_planned",
+    "pr": false
+  },
+  {
+    "event_id": "34495382079",
+    "repo": {
+      "id": 81558476,
+      "name": "ShareX/ShareX_Firefox",
+      "url": "https://api.github.com/repos/ShareX/ShareX_Firefox"
+    },
+    "utc": "2024-01-01T00:03:10Z",
+    "action": "closed",
+    "issue_id": 2056183198,
+    "number": 2,
+    "issue_created": "2023-12-26T08:43:08Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495382800",
+    "repo": {
+      "id": 15204860,
+      "name": "papers-we-love/papers-we-love",
+      "url": "https://api.github.com/repos/papers-we-love/papers-we-love"
+    },
+    "utc": "2024-01-01T00:03:16Z",
+    "action": "opened",
+    "issue_id": 2061195132,
+    "number": 783,
+    "issue_created": "2024-01-01T00:03:15Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495383628",
+    "repo": {
+      "id": 737614894,
+      "name": "resoluteCoder/pysnake",
+      "url": "https://api.github.com/repos/resoluteCoder/pysnake"
+    },
+    "utc": "2024-01-01T00:03:24Z",
+    "action": "opened",
+    "issue_id": 2061195167,
+    "number": 7,
+    "issue_created": "2024-01-01T00:03:22Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495383633",
+    "repo": {
+      "id": 80862584,
+      "name": "WordPress/gutenberg",
+      "url": "https://api.github.com/repos/WordPress/gutenberg"
+    },
+    "utc": "2024-01-01T00:03:24Z",
+    "action": "closed",
+    "issue_id": 1991013276,
+    "number": 56087,
+    "issue_created": "2023-11-13T16:29:20Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "not_planned",
+    "pr": false
+  },
+  {
+    "event_id": "34495384533",
+    "repo": {
+      "id": 623085657,
+      "name": "IgnisDa/ryot",
+      "url": "https://api.github.com/repos/IgnisDa/ryot"
+    },
+    "utc": "2024-01-01T00:03:32Z",
+    "action": "closed",
+    "issue_id": 2061000029,
+    "number": 533,
+    "issue_created": "2023-12-31T09:30:45Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495384608",
+    "repo": {
+      "id": 682825295,
+      "name": "Elysium-Everlasting/aponia.js",
+      "url": "https://api.github.com/repos/Elysium-Everlasting/aponia.js"
+    },
+    "utc": "2024-01-01T00:03:33Z",
+    "action": "opened",
+    "issue_id": 2061195222,
+    "number": 9,
+    "issue_created": "2024-01-01T00:03:31Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495384663",
+    "repo": {
+      "id": 480505735,
+      "name": "Rapter1990/SpringBootElk",
+      "url": "https://api.github.com/repos/Rapter1990/SpringBootElk"
+    },
+    "utc": "2024-01-01T00:03:33Z",
+    "action": "opened",
+    "issue_id": 2061195231,
+    "number": 1,
+    "issue_created": "2024-01-01T00:03:32Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495385097",
+    "repo": {
+      "id": 234798131,
+      "name": "TingluoHuang/proxy-test",
+      "url": "https://api.github.com/repos/TingluoHuang/proxy-test"
+    },
+    "utc": "2024-01-01T00:03:37Z",
+    "action": "opened",
+    "issue_id": 2061195253,
+    "number": 86028,
+    "issue_created": "2024-01-01T00:03:35Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495385128",
+    "repo": {
+      "id": 737655012,
+      "name": "swaldegs1/My-repository-6s9v0qvqdho",
+      "url": "https://api.github.com/repos/swaldegs1/My-repository-6s9v0qvqdho"
+    },
+    "utc": "2024-01-01T00:03:37Z",
+    "action": "opened",
+    "issue_id": 2061195257,
+    "number": 1,
+    "issue_created": "2024-01-01T00:03:36Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495385201",
+    "repo": {
+      "id": 209299597,
+      "name": "DBC-Works/working-time-around",
+      "url": "https://api.github.com/repos/DBC-Works/working-time-around"
+    },
+    "utc": "2024-01-01T00:03:38Z",
+    "action": "closed",
+    "issue_id": 1956084586,
+    "number": 79,
+    "issue_created": "2023-10-22T22:43:39Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495385254",
+    "repo": {
+      "id": 9432220,
+      "name": "wesnoth/wesnoth",
+      "url": "https://api.github.com/repos/wesnoth/wesnoth"
+    },
+    "utc": "2024-01-01T00:03:38Z",
+    "action": "opened",
+    "issue_id": 2061195269,
+    "number": 8181,
+    "issue_created": "2024-01-01T00:03:37Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495385282",
+    "repo": {
+      "id": 599922289,
+      "name": "NotJoeMartinez/chess-insights",
+      "url": "https://api.github.com/repos/NotJoeMartinez/chess-insights"
+    },
+    "utc": "2024-01-01T00:03:38Z",
+    "action": "opened",
+    "issue_id": 2061195267,
+    "number": 44,
+    "issue_created": "2024-01-01T00:03:37Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495385752",
+    "repo": {
+      "id": 81740240,
+      "name": "JJoriping/KKuTu",
+      "url": "https://api.github.com/repos/JJoriping/KKuTu"
+    },
+    "utc": "2024-01-01T00:03:42Z",
+    "action": "closed",
+    "issue_id": 2061010362,
+    "number": 1100,
+    "issue_created": "2023-12-31T10:11:46Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495385900",
+    "repo": {
+      "id": 263624432,
+      "name": "Blockception/VSCode-Bedrock-Development-Extension",
+      "url": "https://api.github.com/repos/Blockception/VSCode-Bedrock-Development-Extension"
+    },
+    "utc": "2024-01-01T00:03:44Z",
+    "action": "closed",
+    "issue_id": 2061180991,
+    "number": 494,
+    "issue_created": "2023-12-31T22:30:31Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495386196",
+    "repo": {
+      "id": 15058697,
+      "name": "Glitchfiend/ToughAsNails",
+      "url": "https://api.github.com/repos/Glitchfiend/ToughAsNails"
+    },
+    "utc": "2024-01-01T00:03:46Z",
+    "action": "closed",
+    "issue_id": 1014603765,
+    "number": 711,
+    "issue_created": "2021-10-04T00:10:14Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  },
+  {
+    "event_id": "34495388218",
+    "repo": {
+      "id": 656067195,
+      "name": "kinjalsoftnoesis/Test",
+      "url": "https://api.github.com/repos/kinjalsoftnoesis/Test"
+    },
+    "utc": "2024-01-01T00:04:03Z",
+    "action": "opened",
+    "issue_id": 2061195438,
+    "number": 113261,
+    "issue_created": "2024-01-01T00:04:02Z",
+    "state": "open",
+    "has_reason": true,
+    "reason": null,
+    "pr": false
+  },
+  {
+    "event_id": "34495389695",
+    "repo": {
+      "id": 701080460,
+      "name": "dylanhogg/llmgraph",
+      "url": "https://api.github.com/repos/dylanhogg/llmgraph"
+    },
+    "utc": "2024-01-01T00:04:15Z",
+    "action": "closed",
+    "issue_id": 2060318080,
+    "number": 2,
+    "issue_created": "2023-12-29T18:34:18Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "not_planned",
+    "pr": false
+  },
+  {
+    "event_id": "34495390638",
+    "repo": {
+      "id": 701080460,
+      "name": "dylanhogg/llmgraph",
+      "url": "https://api.github.com/repos/dylanhogg/llmgraph"
+    },
+    "utc": "2024-01-01T00:04:23Z",
+    "action": "closed",
+    "issue_id": 2060318544,
+    "number": 3,
+    "issue_created": "2023-12-29T18:34:58Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "not_planned",
+    "pr": false
+  },
+  {
+    "event_id": "34495390959",
+    "repo": {
+      "id": 26456792,
+      "name": "slackapi/python-slack-sdk",
+      "url": "https://api.github.com/repos/slackapi/python-slack-sdk"
+    },
+    "utc": "2024-01-01T00:04:26Z",
+    "action": "closed",
+    "issue_id": 1994963296,
+    "number": 1426,
+    "issue_created": "2023-11-15T15:06:02Z",
+    "state": "closed",
+    "has_reason": true,
+    "reason": "completed",
+    "pr": false
+  }
+]

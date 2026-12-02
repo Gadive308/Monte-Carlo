@@ -1,0 +1,36 @@
+{
+  "command": "python -m scripts.run_graphql_volume pilot --input results\\graphql-weekly\\54ccb9effc2747128bf2525942516725 --out results\\harness-runs\\graphql11-d0faf36cc6174b2a8ddfd619ca801c25/replay --approved-pilot",
+  "pilot": "results\\graphql-pilot\\54ccb9effc2747128bf2525942516725",
+  "matched_sha256": {
+    "equal_repo.json": "f5060f91ecdfe81d9e967df591eb28adb00f7c8dbd10955d28bed40628a16d5a",
+    "metrics.json": "4a0b4a91719bbb4b3760b40439a0fc8604821b5c257daa64a9db263c9294a643",
+    "plan.json": "9962bcb31018d7a564211a9991ef1699a0d6b576ca1b56c8ba8374a19d979da2",
+    "progress.log": "aa4b6569150332f7295ee7ba51ae7825be27c26d019a0abfb3142b5f303abe3e",
+    "scikit-learn_scikit-learn-2023-12-18.json": "f0e6c78ebc001385ea86cd7fc0e3639f70adb7f21a547176ebfe79a76219f551",
+    "scikit-learn_scikit-learn-2024-03-11.json": "2c08c56ce05f2edb9d21054442e971dd5c45ebf8ff7d663f7443c4315307a678",
+    "scikit-learn_scikit-learn-2024-07-01.json": "59b41960840d07daa2e5e0ef6340a4351f7f944c41b3c4dea05073eabdb5b5e9"
+  },
+  "qa_sha256": "4e9d1a4b22b18ad776335c50ff1895089922808d8376e914fb86308b74f829e5",
+  "qa_candidates": 9340,
+  "outside_full_weeks_by_inventory_repo": {
+    "matplotlib/matplotlib": 2,
+    "numpy/numpy": 4,
+    "pandas-dev/pandas": 2,
+    "scikit-learn/scikit-learn": 1,
+    "scipy/scipy": 5,
+    "sympy/sympy": 2
+  },
+  "weekly_candidates": 9324,
+  "weekly_sha256": "8fb0e03ff1f3d658c9b152c13ddbdd8cb5f47d3f3e266ed9b7a37e5c9dfeca58",
+  "interpreter": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "final_runner_file_matches": {
+    "equal_repo.json": true,
+    "metrics.json": true,
+    "plan.json": false,
+    "progress.log": true,
+    "scikit-learn_scikit-learn-2023-12-18.json": true,
+    "scikit-learn_scikit-learn-2024-03-11.json": true,
+    "scikit-learn_scikit-learn-2024-07-01.json": true
+  },
+  "final_runner_note": "Only the full-mode gate call changed. plan.json includes the runner source digest."
+}

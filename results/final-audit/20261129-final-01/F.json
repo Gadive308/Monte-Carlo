@@ -1,0 +1,1444 @@
+{
+  "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "interpreter": "F:\\Project\\qlda\\.venv\\Scripts\\python.exe",
+  "pdf": "F:\\Download\\finalterm2026_qlda_final.pdf",
+  "pdf_sha256": "64457bf3606f6f6c4b7340b63c3b5a8ba50705b888b7c86d1a920982f766e886",
+  "pdf_bytes": 1063702,
+  "plan": "aded5748aa1462b1e81a7de464bf1d5b53127d0a0ac3be577e3262b903fd064a",
+  "internal_blocks": 120,
+  "checks": {
+    "lock": 3,
+    "backup": 1,
+    "weekly lock": 1,
+    "weekly": 3,
+    "approval": 14,
+    "full": 120,
+    "step9 output": 4,
+    "step9 source": 1,
+    "step9 metrics": 1,
+    "step9 input": 1,
+    "test log": 1,
+    "archived sources": 42,
+    "archived replay": 7,
+    "QA candidate table": 1,
+    "QA script": 1,
+    "LaTeX ZIP": 1
+  },
+  "mismatches": [],
+  "hashes": [
+    {
+      "scope": "lock",
+      "path": "docs\\research-review\\protocol-1.1.md",
+      "expected": "bcc92df9ad493ef5b40b8bf3bcf09406ac36853b94d4c8e40c7657732e2799ad",
+      "actual": "bcc92df9ad493ef5b40b8bf3bcf09406ac36853b94d4c8e40c7657732e2799ad",
+      "match": true
+    },
+    {
+      "scope": "lock",
+      "path": "config\\experiment.json",
+      "expected": "bd6bdc737246f412d8ffca6bee3c215eb897b3a39acd40f7047f3ea21dcf12d4",
+      "actual": "bd6bdc737246f412d8ffca6bee3c215eb897b3a39acd40f7047f3ea21dcf12d4",
+      "match": true
+    },
+    {
+      "scope": "lock",
+      "path": "results\\graphql-qa\\9a8c5afa89c041be89be4f14d701c11c\\verified\\conditional-replay.json",
+      "expected": "546fdd021993f56e80f5920a8dd13007341f380b5962ca4c28c193b269e45b06",
+      "actual": "546fdd021993f56e80f5920a8dd13007341f380b5962ca4c28c193b269e45b06",
+      "match": true
+    },
+    {
+      "scope": "backup",
+      "path": "results\\graphql-qa\\9a8c5afa89c041be89be4f14d701c11c\\backup.sqlite",
+      "expected": "a5b9bfdbe18a6d26b9d2a858b4ebe158ece32398cc4bef448954f5e2cd3dc62f",
+      "actual": "a5b9bfdbe18a6d26b9d2a858b4ebe158ece32398cc4bef448954f5e2cd3dc62f",
+      "match": true
+    },
+    {
+      "scope": "weekly lock",
+      "path": "config\\protocol-1.1.lock.json",
+      "expected": "2f2ce7b3e43b465bbb7b17b18b6710b38b72dafb440af9436708883b6b8a4f20",
+      "actual": "2f2ce7b3e43b465bbb7b17b18b6710b38b72dafb440af9436708883b6b8a4f20",
+      "match": true
+    },
+    {
+      "scope": "weekly",
+      "path": "results\\graphql-weekly\\54ccb9effc2747128bf2525942516725\\events.csv",
+      "expected": "390045ccf0b989e284d354c3ac53cb13f7c9eff247233aea5aa08c52fda70ffa",
+      "actual": "390045ccf0b989e284d354c3ac53cb13f7c9eff247233aea5aa08c52fda70ffa",
+      "match": true
+    },
+    {
+      "scope": "weekly",
+      "path": "results\\graphql-weekly\\54ccb9effc2747128bf2525942516725\\weekly.csv",
+      "expected": "8fb0e03ff1f3d658c9b152c13ddbdd8cb5f47d3f3e266ed9b7a37e5c9dfeca58",
+      "actual": "8fb0e03ff1f3d658c9b152c13ddbdd8cb5f47d3f3e266ed9b7a37e5c9dfeca58",
+      "match": true
+    },
+    {
+      "scope": "weekly",
+      "path": "results\\graphql-weekly\\54ccb9effc2747128bf2525942516725\\coverage-impact.json",
+      "expected": "06c6a7b0b6ab84b8c39af35138f8c8fb1ae96584811db62d3f5d6e5d10d65309",
+      "actual": "06c6a7b0b6ab84b8c39af35138f8c8fb1ae96584811db62d3f5d6e5d10d65309",
+      "match": true
+    },
+    {
+      "scope": "approval",
+      "path": "config\\protocol-1.1.lock.json",
+      "expected": "2f2ce7b3e43b465bbb7b17b18b6710b38b72dafb440af9436708883b6b8a4f20",
+      "actual": "2f2ce7b3e43b465bbb7b17b18b6710b38b72dafb440af9436708883b6b8a4f20",
+      "match": true
+    },
+    {
+      "scope": "approval",
+      "path": "results\\graphql-weekly\\54ccb9effc2747128bf2525942516725\\manifest.json",
+      "expected": "88bd17ead7c55b05bc740483ee04ed0952c1e61a32e947627c39b0ded1a999b9",
+      "actual": "88bd17ead7c55b05bc740483ee04ed0952c1e61a32e947627c39b0ded1a999b9",
+      "match": true
+    },
+    {
+      "scope": "approval",
+      "path": "results\\harness-runs\\graphql11-d0faf36cc6174b2a8ddfd619ca801c25\\comparison.json",
+      "expected": "3aebdf6bf40291a5389f460ae43d78480d8fb8e3ccba80aa0b6de572e195c0f9",
+      "actual": "3aebdf6bf40291a5389f460ae43d78480d8fb8e3ccba80aa0b6de572e195c0f9",
+      "match": true
+    },
+    {
+      "scope": "approval",
+      "path": "scripts\\run_graphql_volume.py",
+      "expected": "df0f4ef2f4b0eba603b000dd37043f2d54341fd05bf35383084d32160b9383ce",
+      "actual": "df0f4ef2f4b0eba603b000dd37043f2d54341fd05bf35383084d32160b9383ce",
+      "match": true
+    },
+    {
+      "scope": "approval",
+      "path": "src\\forecast.py",
+      "expected": "8d7b8f604e645f594f0e7a620a3d847883a9724670f6da49d135e9bbda6a1603",
+      "actual": "8d7b8f604e645f594f0e7a620a3d847883a9724670f6da49d135e9bbda6a1603",
+      "match": true
+    },
+    {
+      "scope": "approval",
+      "path": "src\\evaluation.py",
+      "expected": "363f2ca7ea6b0ffb0e71c54b0f9dc226a304b486ab644a4090e2280a37bb2c30",
+      "actual": "363f2ca7ea6b0ffb0e71c54b0f9dc226a304b486ab644a4090e2280a37bb2c30",
+      "match": true
+    },
+    {
+      "scope": "approval",
+      "path": "src\\volume_scores.py",
+      "expected": "ff07a2d32886c9d992481f2546e3923ba8977bcca3f755dd868cf58e4b43d434",
+      "actual": "ff07a2d32886c9d992481f2546e3923ba8977bcca3f755dd868cf58e4b43d434",
+      "match": true
+    },
+    {
+      "scope": "approval",
+      "path": "results\\graphql-pilot\\54ccb9effc2747128bf2525942516725\\equal_repo.json",
+      "expected": "f5060f91ecdfe81d9e967df591eb28adb00f7c8dbd10955d28bed40628a16d5a",
+      "actual": "f5060f91ecdfe81d9e967df591eb28adb00f7c8dbd10955d28bed40628a16d5a",
+      "match": true
+    },
+    {
+      "scope": "approval",
+      "path": "results\\graphql-pilot\\54ccb9effc2747128bf2525942516725\\metrics.json",
+      "expected": "4a0b4a91719bbb4b3760b40439a0fc8604821b5c257daa64a9db263c9294a643",
+      "actual": "4a0b4a91719bbb4b3760b40439a0fc8604821b5c257daa64a9db263c9294a643",
+      "match": true
+    },
+    {
+      "scope": "approval",
+      "path": "results\\graphql-pilot\\54ccb9effc2747128bf2525942516725\\plan.json",
+      "expected": "9962bcb31018d7a564211a9991ef1699a0d6b576ca1b56c8ba8374a19d979da2",
+      "actual": "9962bcb31018d7a564211a9991ef1699a0d6b576ca1b56c8ba8374a19d979da2",
+      "match": true
+    },
+    {
+      "scope": "approval",
+      "path": "results\\graphql-pilot\\54ccb9effc2747128bf2525942516725\\progress.log",
+      "expected": "aa4b6569150332f7295ee7ba51ae7825be27c26d019a0abfb3142b5f303abe3e",
+      "actual": "aa4b6569150332f7295ee7ba51ae7825be27c26d019a0abfb3142b5f303abe3e",
+      "match": true
+    },
+    {
+      "scope": "approval",
+      "path": "results\\graphql-pilot\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2023-12-18.json",
+      "expected": "f0e6c78ebc001385ea86cd7fc0e3639f70adb7f21a547176ebfe79a76219f551",
+      "actual": "f0e6c78ebc001385ea86cd7fc0e3639f70adb7f21a547176ebfe79a76219f551",
+      "match": true
+    },
+    {
+      "scope": "approval",
+      "path": "results\\graphql-pilot\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2024-03-11.json",
+      "expected": "2c08c56ce05f2edb9d21054442e971dd5c45ebf8ff7d663f7443c4315307a678",
+      "actual": "2c08c56ce05f2edb9d21054442e971dd5c45ebf8ff7d663f7443c4315307a678",
+      "match": true
+    },
+    {
+      "scope": "approval",
+      "path": "results\\graphql-pilot\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2024-07-01.json",
+      "expected": "59b41960840d07daa2e5e0ef6340a4351f7f944c41b3c4dea05073eabdb5b5e9",
+      "actual": "59b41960840d07daa2e5e0ef6340a4351f7f944c41b3c4dea05073eabdb5b5e9",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\matplotlib_matplotlib-2023-07-03.json",
+      "expected": "b5a0b39be34d173dbb1e77408a6bb70b167a34f2ad759761ae98c52ebee8c76d",
+      "actual": "b5a0b39be34d173dbb1e77408a6bb70b167a34f2ad759761ae98c52ebee8c76d",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\matplotlib_matplotlib-2023-07-31.json",
+      "expected": "d058110fd2347aa47ce76d1fa43bd2fc03c1235ab7c8e69d9415b717566e4923",
+      "actual": "d058110fd2347aa47ce76d1fa43bd2fc03c1235ab7c8e69d9415b717566e4923",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\matplotlib_matplotlib-2023-08-28.json",
+      "expected": "87809a67e2c83f89068a6689e0beec24abf9373dc02bbec534aef72dcd307c00",
+      "actual": "87809a67e2c83f89068a6689e0beec24abf9373dc02bbec534aef72dcd307c00",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\matplotlib_matplotlib-2023-09-25.json",
+      "expected": "7e9bbcf450ddffa4be77b8dab1c8c1cdb4ddc2eb791e5b058e40de68cabe0b9d",
+      "actual": "7e9bbcf450ddffa4be77b8dab1c8c1cdb4ddc2eb791e5b058e40de68cabe0b9d",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\matplotlib_matplotlib-2023-10-23.json",
+      "expected": "6e4be28d04e2ee56dc54e13bd8b798ce59cd37aefd818ff101d2345b5364b181",
+      "actual": "6e4be28d04e2ee56dc54e13bd8b798ce59cd37aefd818ff101d2345b5364b181",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\matplotlib_matplotlib-2023-11-20.json",
+      "expected": "b08a04dd6c332c410aca17282870a8b1e69b771705c04aae7b1c152738d63cfd",
+      "actual": "b08a04dd6c332c410aca17282870a8b1e69b771705c04aae7b1c152738d63cfd",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\matplotlib_matplotlib-2023-12-18.json",
+      "expected": "604f1474c217f0dd33f671a0be7c574ef4e0d52c7a9c24c9d635907b56c5d622",
+      "actual": "604f1474c217f0dd33f671a0be7c574ef4e0d52c7a9c24c9d635907b56c5d622",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\matplotlib_matplotlib-2024-01-15.json",
+      "expected": "44fe8f1d81046954eab29f5a7292b635de15c51baa3a73b6ffb240115bdc88e8",
+      "actual": "44fe8f1d81046954eab29f5a7292b635de15c51baa3a73b6ffb240115bdc88e8",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\matplotlib_matplotlib-2024-02-12.json",
+      "expected": "34d46e7e36047f0fbfe0424bfe057834171e518612e072fc1660f01c296cdadd",
+      "actual": "34d46e7e36047f0fbfe0424bfe057834171e518612e072fc1660f01c296cdadd",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\matplotlib_matplotlib-2024-03-11.json",
+      "expected": "90ac8e9a0847a53b0f0d4ba47d232d2b7d03c985f5a3a91d234131109e777b0e",
+      "actual": "90ac8e9a0847a53b0f0d4ba47d232d2b7d03c985f5a3a91d234131109e777b0e",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\matplotlib_matplotlib-2024-04-08.json",
+      "expected": "ca0048d04c3db714fdbe7fc72856632f07cd7751af5bdff06742cae8bf1b64d5",
+      "actual": "ca0048d04c3db714fdbe7fc72856632f07cd7751af5bdff06742cae8bf1b64d5",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\matplotlib_matplotlib-2024-05-06.json",
+      "expected": "0877605ef242056f6d7bb6c1908589325edc9ce2aa14db703e5ccdb163fb44a1",
+      "actual": "0877605ef242056f6d7bb6c1908589325edc9ce2aa14db703e5ccdb163fb44a1",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\matplotlib_matplotlib-2024-06-03.json",
+      "expected": "36b843c75e3c1e8d5ca48bd29f3447c337d4cdccdf5d9fb78688ec8cc822b9c6",
+      "actual": "36b843c75e3c1e8d5ca48bd29f3447c337d4cdccdf5d9fb78688ec8cc822b9c6",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\matplotlib_matplotlib-2024-07-01.json",
+      "expected": "3de1cc6b40603da23806b1c6cddd50228736e1f19de01ac2da20bbbb06cd73ed",
+      "actual": "3de1cc6b40603da23806b1c6cddd50228736e1f19de01ac2da20bbbb06cd73ed",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\matplotlib_matplotlib-2024-07-29.json",
+      "expected": "f9e132abbd792b0b83ecdce21889fba1250eacd8141cd4f016a2a009548335c6",
+      "actual": "f9e132abbd792b0b83ecdce21889fba1250eacd8141cd4f016a2a009548335c6",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\matplotlib_matplotlib-2024-08-26.json",
+      "expected": "8f7b05b6af9f6e14c96f67961cfec917bdcda464a66743d161fd2f26a3b2ef66",
+      "actual": "8f7b05b6af9f6e14c96f67961cfec917bdcda464a66743d161fd2f26a3b2ef66",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\matplotlib_matplotlib-2024-09-23.json",
+      "expected": "d04ab682a3e8c66f9c4cdcd8ef59edfc4271b031a969692350f29360a984e724",
+      "actual": "d04ab682a3e8c66f9c4cdcd8ef59edfc4271b031a969692350f29360a984e724",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\matplotlib_matplotlib-2024-10-21.json",
+      "expected": "3edeb3c780b32f5c2fa3e5a8bb2a1324535d5df47babaa4fff13e59ec089c100",
+      "actual": "3edeb3c780b32f5c2fa3e5a8bb2a1324535d5df47babaa4fff13e59ec089c100",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\matplotlib_matplotlib-2024-11-18.json",
+      "expected": "b33e103381f8364e799e4ca28ea417791420faa1b4419ba272c09fd38fda5347",
+      "actual": "b33e103381f8364e799e4ca28ea417791420faa1b4419ba272c09fd38fda5347",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\matplotlib_matplotlib-2024-12-16.json",
+      "expected": "a92b8f7855437a8cbe338edf952558e9210ea1425dc365ac4b1bf74c9a046b2b",
+      "actual": "a92b8f7855437a8cbe338edf952558e9210ea1425dc365ac4b1bf74c9a046b2b",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\numpy_numpy-2023-07-03.json",
+      "expected": "04e39450d1b1f278aa3d257c83e506f3646f14ae14e6f7d039348e1062e190e5",
+      "actual": "04e39450d1b1f278aa3d257c83e506f3646f14ae14e6f7d039348e1062e190e5",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\numpy_numpy-2023-07-31.json",
+      "expected": "fed0474788133c1c4254ca630546a794b0c90aed58296224f49a4fe6491a20bb",
+      "actual": "fed0474788133c1c4254ca630546a794b0c90aed58296224f49a4fe6491a20bb",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\numpy_numpy-2023-08-28.json",
+      "expected": "af4741f809517f9dd9fdbbd82d5ba352fe043eaec62c52b0e722c28bec1d0f3f",
+      "actual": "af4741f809517f9dd9fdbbd82d5ba352fe043eaec62c52b0e722c28bec1d0f3f",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\numpy_numpy-2023-09-25.json",
+      "expected": "2b09f6ce7bf5058171b28bdf1ae2e2bf01622ffcad4f659ce3f5d9f0ca5887b2",
+      "actual": "2b09f6ce7bf5058171b28bdf1ae2e2bf01622ffcad4f659ce3f5d9f0ca5887b2",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\numpy_numpy-2023-10-23.json",
+      "expected": "c26577d9768e05282b9299f7987b8b55b4610e0e8eef550d2e2e00f83c0739d1",
+      "actual": "c26577d9768e05282b9299f7987b8b55b4610e0e8eef550d2e2e00f83c0739d1",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\numpy_numpy-2023-11-20.json",
+      "expected": "b5287698e1523374c4fa28b704cc5c0ee6cb1368f79df3116ec4e4aeac2f01a2",
+      "actual": "b5287698e1523374c4fa28b704cc5c0ee6cb1368f79df3116ec4e4aeac2f01a2",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\numpy_numpy-2023-12-18.json",
+      "expected": "9646e4708a6161980572082a945058ea104a2678113840b981d55fd927d562dc",
+      "actual": "9646e4708a6161980572082a945058ea104a2678113840b981d55fd927d562dc",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\numpy_numpy-2024-01-15.json",
+      "expected": "51dbd06a1805120f1caef70a45c890daf46b52b6db85a7a132570e1971355620",
+      "actual": "51dbd06a1805120f1caef70a45c890daf46b52b6db85a7a132570e1971355620",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\numpy_numpy-2024-02-12.json",
+      "expected": "0816fcbb514bc3f19722e163ac40691c33c402c54698ebf07c0c94538cea2e9b",
+      "actual": "0816fcbb514bc3f19722e163ac40691c33c402c54698ebf07c0c94538cea2e9b",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\numpy_numpy-2024-03-11.json",
+      "expected": "fd06c83a290e416bf2f5d110d580746269d35ebd8041a7e15657026bbc5f62d3",
+      "actual": "fd06c83a290e416bf2f5d110d580746269d35ebd8041a7e15657026bbc5f62d3",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\numpy_numpy-2024-04-08.json",
+      "expected": "aa165f3dba6be99dca5976ee0df487767a2c7ccc4ba773a85cfa1222971f6fc5",
+      "actual": "aa165f3dba6be99dca5976ee0df487767a2c7ccc4ba773a85cfa1222971f6fc5",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\numpy_numpy-2024-05-06.json",
+      "expected": "241c736206bd75e5aeba55798093138347e476e099843c57c85701bfe5f3bcef",
+      "actual": "241c736206bd75e5aeba55798093138347e476e099843c57c85701bfe5f3bcef",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\numpy_numpy-2024-06-03.json",
+      "expected": "04db84ecefd3727a13b1cefeed6eb21cc8041aaa0cdf669632ba790c4b4d1907",
+      "actual": "04db84ecefd3727a13b1cefeed6eb21cc8041aaa0cdf669632ba790c4b4d1907",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\numpy_numpy-2024-07-01.json",
+      "expected": "2deacfcd924c274c34f28b357e33ec02015f99976e0dd9a513fbf90be9c37ad0",
+      "actual": "2deacfcd924c274c34f28b357e33ec02015f99976e0dd9a513fbf90be9c37ad0",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\numpy_numpy-2024-07-29.json",
+      "expected": "0281e38c736ff8086be1c26fa3ad948413afc8da51d7f74bf019b4aa748527db",
+      "actual": "0281e38c736ff8086be1c26fa3ad948413afc8da51d7f74bf019b4aa748527db",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\numpy_numpy-2024-08-26.json",
+      "expected": "867127505dc5080c504a690d86033ffea45f7c4da7eb9baad34f312b3c489258",
+      "actual": "867127505dc5080c504a690d86033ffea45f7c4da7eb9baad34f312b3c489258",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\numpy_numpy-2024-09-23.json",
+      "expected": "5ff7cfe6a7db9e04f3b55287d5cba5f30ca64cd94f8bd69bb6946ad4ff5d093f",
+      "actual": "5ff7cfe6a7db9e04f3b55287d5cba5f30ca64cd94f8bd69bb6946ad4ff5d093f",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\numpy_numpy-2024-10-21.json",
+      "expected": "b10916f1d8b93fe80e73554f6474192150a31864baf07fed6694ef0ddc0b22a7",
+      "actual": "b10916f1d8b93fe80e73554f6474192150a31864baf07fed6694ef0ddc0b22a7",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\numpy_numpy-2024-11-18.json",
+      "expected": "baf7903eaf697937bf57be208d5365f58e97f3dc5226f0bf6c0fa0bdf2b9edca",
+      "actual": "baf7903eaf697937bf57be208d5365f58e97f3dc5226f0bf6c0fa0bdf2b9edca",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\numpy_numpy-2024-12-16.json",
+      "expected": "7ec631eee934a575b07087a2a10406630b298a8c0a6f03624af8a53d6af44094",
+      "actual": "7ec631eee934a575b07087a2a10406630b298a8c0a6f03624af8a53d6af44094",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\pandas-dev_pandas-2023-07-03.json",
+      "expected": "461bd8042f39130d15d523d8b3285e8752d06fccb68124987ab9cd788c2e84cc",
+      "actual": "461bd8042f39130d15d523d8b3285e8752d06fccb68124987ab9cd788c2e84cc",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\pandas-dev_pandas-2023-07-31.json",
+      "expected": "eb7fbbab4bd0d50b2e759313b8e17e1bfe82c60769eca9d580b2123d09a45a03",
+      "actual": "eb7fbbab4bd0d50b2e759313b8e17e1bfe82c60769eca9d580b2123d09a45a03",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\pandas-dev_pandas-2023-08-28.json",
+      "expected": "5f014c74d410ddb6d6fdd8fa418df87ed835f6e875d30f5ac3322e9ee524a2d0",
+      "actual": "5f014c74d410ddb6d6fdd8fa418df87ed835f6e875d30f5ac3322e9ee524a2d0",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\pandas-dev_pandas-2023-09-25.json",
+      "expected": "01f4d8ae1ec467a934b6593cd405e795a55505badbd8e082afdbae30b6db8abd",
+      "actual": "01f4d8ae1ec467a934b6593cd405e795a55505badbd8e082afdbae30b6db8abd",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\pandas-dev_pandas-2023-10-23.json",
+      "expected": "1ddfd327057795805548e4f3ec830b436c1995f73f908014482bbad2f38f2b15",
+      "actual": "1ddfd327057795805548e4f3ec830b436c1995f73f908014482bbad2f38f2b15",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\pandas-dev_pandas-2023-11-20.json",
+      "expected": "344fe8e06d565d7f6483168cbc02da8d2eb33e49fd05b5d832886e43924bc675",
+      "actual": "344fe8e06d565d7f6483168cbc02da8d2eb33e49fd05b5d832886e43924bc675",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\pandas-dev_pandas-2023-12-18.json",
+      "expected": "e4a58d2774b8c3dc197312eddd948def6b9079612361abd77efc004775435932",
+      "actual": "e4a58d2774b8c3dc197312eddd948def6b9079612361abd77efc004775435932",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\pandas-dev_pandas-2024-01-15.json",
+      "expected": "871d34414cfab71e41a6d9fae1aa4fa4eefdccfa7679f7b689c85e84f8d30dec",
+      "actual": "871d34414cfab71e41a6d9fae1aa4fa4eefdccfa7679f7b689c85e84f8d30dec",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\pandas-dev_pandas-2024-02-12.json",
+      "expected": "5387281611d52877fb88ab18751961ecae02f7a048c567b01110d771b01e2b52",
+      "actual": "5387281611d52877fb88ab18751961ecae02f7a048c567b01110d771b01e2b52",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\pandas-dev_pandas-2024-03-11.json",
+      "expected": "2d2e0f838616f423f1ae7a4bfc69dfdff89190f2c54d05d219e081be7c61410c",
+      "actual": "2d2e0f838616f423f1ae7a4bfc69dfdff89190f2c54d05d219e081be7c61410c",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\pandas-dev_pandas-2024-04-08.json",
+      "expected": "799c51655d4aedc3caf0225f4f60480541d27cb7a9c69054883a0c6a0487971f",
+      "actual": "799c51655d4aedc3caf0225f4f60480541d27cb7a9c69054883a0c6a0487971f",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\pandas-dev_pandas-2024-05-06.json",
+      "expected": "1f154be1cbcacfd1bd8bd86ee5af9d6cc1bbfdc8b75a1299b4ee2edab93b0d75",
+      "actual": "1f154be1cbcacfd1bd8bd86ee5af9d6cc1bbfdc8b75a1299b4ee2edab93b0d75",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\pandas-dev_pandas-2024-06-03.json",
+      "expected": "1f0d31dd99569f5a89c9661a9ed89d4574d32b1d145b736f8ea4bbdc1aa595b1",
+      "actual": "1f0d31dd99569f5a89c9661a9ed89d4574d32b1d145b736f8ea4bbdc1aa595b1",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\pandas-dev_pandas-2024-07-01.json",
+      "expected": "6eaa5109242d1138495e160f828f65102b07814f010cbbb5a1da655866af5bd6",
+      "actual": "6eaa5109242d1138495e160f828f65102b07814f010cbbb5a1da655866af5bd6",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\pandas-dev_pandas-2024-07-29.json",
+      "expected": "e744b94b47d10cdd35bff865ef12bc922b08ff2df1250c2e911f6f44b08cc2c2",
+      "actual": "e744b94b47d10cdd35bff865ef12bc922b08ff2df1250c2e911f6f44b08cc2c2",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\pandas-dev_pandas-2024-08-26.json",
+      "expected": "6087951fd2c542da5f4293c8a6185452f856f94ebe0836936f979629456330e2",
+      "actual": "6087951fd2c542da5f4293c8a6185452f856f94ebe0836936f979629456330e2",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\pandas-dev_pandas-2024-09-23.json",
+      "expected": "4ab33203c23d1a75a424f7869cd798b394b0e41193868d032fa7b3c17dae19d7",
+      "actual": "4ab33203c23d1a75a424f7869cd798b394b0e41193868d032fa7b3c17dae19d7",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\pandas-dev_pandas-2024-10-21.json",
+      "expected": "0d74c4037054d6b4c1c488003d56025c5a5de1b6a3a762dfa1a860177ce55e82",
+      "actual": "0d74c4037054d6b4c1c488003d56025c5a5de1b6a3a762dfa1a860177ce55e82",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\pandas-dev_pandas-2024-11-18.json",
+      "expected": "1151582ccb58ee1d5e7127aabe448d0951941e5d5fc821152d2e339740a93b12",
+      "actual": "1151582ccb58ee1d5e7127aabe448d0951941e5d5fc821152d2e339740a93b12",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\pandas-dev_pandas-2024-12-16.json",
+      "expected": "a52a7924eec19b47a67578083c7a24e5139b90087ef5e941795c69808e7bb483",
+      "actual": "a52a7924eec19b47a67578083c7a24e5139b90087ef5e941795c69808e7bb483",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2023-07-03.json",
+      "expected": "025538ac5649da343aaff6c107b2f36ee65eb615d9777007b6f7aae927376b7c",
+      "actual": "025538ac5649da343aaff6c107b2f36ee65eb615d9777007b6f7aae927376b7c",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2023-07-31.json",
+      "expected": "7aa45f56d3e092f523542a919267a13480cec4245b4fe70197f16aa9d0d406e3",
+      "actual": "7aa45f56d3e092f523542a919267a13480cec4245b4fe70197f16aa9d0d406e3",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2023-08-28.json",
+      "expected": "e4f30c127d88eb67d7821814248fff55e9e3de3f14a0d71c930336e5d217b7e4",
+      "actual": "e4f30c127d88eb67d7821814248fff55e9e3de3f14a0d71c930336e5d217b7e4",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2023-09-25.json",
+      "expected": "0de76292bb4ca901064844c54b268b7a691038560a9187b3586f9fbe12cf3ff2",
+      "actual": "0de76292bb4ca901064844c54b268b7a691038560a9187b3586f9fbe12cf3ff2",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2023-10-23.json",
+      "expected": "b52023ba7457ef69afe073302ef468e91ea86265567b27a27e38882c8772c5d7",
+      "actual": "b52023ba7457ef69afe073302ef468e91ea86265567b27a27e38882c8772c5d7",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2023-11-20.json",
+      "expected": "b564dd504d56c52d7d22cdd91bb3e5bd932164d4fae07c304406fbaa8b5547b4",
+      "actual": "b564dd504d56c52d7d22cdd91bb3e5bd932164d4fae07c304406fbaa8b5547b4",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2023-12-18.json",
+      "expected": "f0e6c78ebc001385ea86cd7fc0e3639f70adb7f21a547176ebfe79a76219f551",
+      "actual": "f0e6c78ebc001385ea86cd7fc0e3639f70adb7f21a547176ebfe79a76219f551",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2024-01-15.json",
+      "expected": "29b62addcd7598464c920fdc57b7c14a4a956fe9b06200b61db4c2c1b6a2879e",
+      "actual": "29b62addcd7598464c920fdc57b7c14a4a956fe9b06200b61db4c2c1b6a2879e",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2024-02-12.json",
+      "expected": "e554b7198912c3c452f6fa8a18b85a41355baa5dce6c9068074859029fcc9625",
+      "actual": "e554b7198912c3c452f6fa8a18b85a41355baa5dce6c9068074859029fcc9625",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2024-03-11.json",
+      "expected": "2c08c56ce05f2edb9d21054442e971dd5c45ebf8ff7d663f7443c4315307a678",
+      "actual": "2c08c56ce05f2edb9d21054442e971dd5c45ebf8ff7d663f7443c4315307a678",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2024-04-08.json",
+      "expected": "bb45eb58968a6b8a3ff44de81131f56ebb08e28aa039d490bdd418982bbed59f",
+      "actual": "bb45eb58968a6b8a3ff44de81131f56ebb08e28aa039d490bdd418982bbed59f",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2024-05-06.json",
+      "expected": "1f7909aa72b56c0327ebaffdba8547173eac6f212ef42a00aeb9d2c278fe6395",
+      "actual": "1f7909aa72b56c0327ebaffdba8547173eac6f212ef42a00aeb9d2c278fe6395",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2024-06-03.json",
+      "expected": "88b60cd68f8f2f27e15a8bc7f38263bf083e00d1cf043f4f9af40a7d51998e6e",
+      "actual": "88b60cd68f8f2f27e15a8bc7f38263bf083e00d1cf043f4f9af40a7d51998e6e",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2024-07-01.json",
+      "expected": "59b41960840d07daa2e5e0ef6340a4351f7f944c41b3c4dea05073eabdb5b5e9",
+      "actual": "59b41960840d07daa2e5e0ef6340a4351f7f944c41b3c4dea05073eabdb5b5e9",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2024-07-29.json",
+      "expected": "468daa9cd236659412e5c34df5c8d49e85559475516f59674b8fee69b467b8d5",
+      "actual": "468daa9cd236659412e5c34df5c8d49e85559475516f59674b8fee69b467b8d5",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2024-08-26.json",
+      "expected": "7e3d3520078fc5405c6d6d1441290f8cab7c1b9b533f5552a9f89dcb2b9adc7c",
+      "actual": "7e3d3520078fc5405c6d6d1441290f8cab7c1b9b533f5552a9f89dcb2b9adc7c",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2024-09-23.json",
+      "expected": "61985b3663e977b60b5a1aa2909a74ac625d4ea81392c1be04591bbddf533f58",
+      "actual": "61985b3663e977b60b5a1aa2909a74ac625d4ea81392c1be04591bbddf533f58",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2024-10-21.json",
+      "expected": "71728be58e721a4ed3e4b12a30907816e09ea45603902fa61839789d6dba3f57",
+      "actual": "71728be58e721a4ed3e4b12a30907816e09ea45603902fa61839789d6dba3f57",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2024-11-18.json",
+      "expected": "1d2066b372f6be856b9d1db5868788e1b20eb4155102c6814d9667b968da1899",
+      "actual": "1d2066b372f6be856b9d1db5868788e1b20eb4155102c6814d9667b968da1899",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scikit-learn_scikit-learn-2024-12-16.json",
+      "expected": "2ad9be276e038f572a02c252e482a0f85726641a762db82e83618e8a28816359",
+      "actual": "2ad9be276e038f572a02c252e482a0f85726641a762db82e83618e8a28816359",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scipy_scipy-2023-07-03.json",
+      "expected": "8e7ac7a8a8341780c97047eadb9605aa71986a970d378d9722519a50309130ca",
+      "actual": "8e7ac7a8a8341780c97047eadb9605aa71986a970d378d9722519a50309130ca",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scipy_scipy-2023-07-31.json",
+      "expected": "84f52075a66304e59b37e885fbd0aaf3c21bbbe418dc6e45686e23accc2a7487",
+      "actual": "84f52075a66304e59b37e885fbd0aaf3c21bbbe418dc6e45686e23accc2a7487",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scipy_scipy-2023-08-28.json",
+      "expected": "99ffe6a8859180dbee2efc342e3e2e2eefb046fd027e358753e2449db2f7c261",
+      "actual": "99ffe6a8859180dbee2efc342e3e2e2eefb046fd027e358753e2449db2f7c261",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scipy_scipy-2023-09-25.json",
+      "expected": "6eed3657dcd9e86b72b97e9a7d33f8cc47c67821c22ac5932dc388359d6011bc",
+      "actual": "6eed3657dcd9e86b72b97e9a7d33f8cc47c67821c22ac5932dc388359d6011bc",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scipy_scipy-2023-10-23.json",
+      "expected": "77793eccfc23a16ba152f22b63f6b3ec25188181921a8d5c1fad08355776eba5",
+      "actual": "77793eccfc23a16ba152f22b63f6b3ec25188181921a8d5c1fad08355776eba5",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scipy_scipy-2023-11-20.json",
+      "expected": "94eef77c81acb4d2ea2d939f211ef19b34750fab7109617c1abb1563da2cb474",
+      "actual": "94eef77c81acb4d2ea2d939f211ef19b34750fab7109617c1abb1563da2cb474",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scipy_scipy-2023-12-18.json",
+      "expected": "5bd8a372b589581b66bfd3cb9424789070a7ef0f82a82ca594cbabf181ec4c74",
+      "actual": "5bd8a372b589581b66bfd3cb9424789070a7ef0f82a82ca594cbabf181ec4c74",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scipy_scipy-2024-01-15.json",
+      "expected": "ba5df7c5e802b3aab8d5d05919e8d63df7f52b89ce237d671b948c1c97fd752c",
+      "actual": "ba5df7c5e802b3aab8d5d05919e8d63df7f52b89ce237d671b948c1c97fd752c",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scipy_scipy-2024-02-12.json",
+      "expected": "a967c9c291d3fafcc69f0e9bd550820fc1907346ea56c22bd89a40ceb0256b62",
+      "actual": "a967c9c291d3fafcc69f0e9bd550820fc1907346ea56c22bd89a40ceb0256b62",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scipy_scipy-2024-03-11.json",
+      "expected": "a238d3105f9f39b2e784dc778f9f1200e135ff4adb41b70f420ebe375f0346b6",
+      "actual": "a238d3105f9f39b2e784dc778f9f1200e135ff4adb41b70f420ebe375f0346b6",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scipy_scipy-2024-04-08.json",
+      "expected": "885f68981dace3b5184fb9908b0b0bad113c9100a9d3dd8bb24547576aa108aa",
+      "actual": "885f68981dace3b5184fb9908b0b0bad113c9100a9d3dd8bb24547576aa108aa",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scipy_scipy-2024-05-06.json",
+      "expected": "6e4584bfb2265d04a2a08fd1caf5005e47fa0acc8d330b4a765e142ea08f15bb",
+      "actual": "6e4584bfb2265d04a2a08fd1caf5005e47fa0acc8d330b4a765e142ea08f15bb",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scipy_scipy-2024-06-03.json",
+      "expected": "32bc0f5c75f4436800eee0c0d3fc380449d3ff08611b55b39d30f947e62efc2e",
+      "actual": "32bc0f5c75f4436800eee0c0d3fc380449d3ff08611b55b39d30f947e62efc2e",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scipy_scipy-2024-07-01.json",
+      "expected": "af8d5fa11741f7594d2fc5729d41982aee8e2a170349a32a751f26e8b47fccf5",
+      "actual": "af8d5fa11741f7594d2fc5729d41982aee8e2a170349a32a751f26e8b47fccf5",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scipy_scipy-2024-07-29.json",
+      "expected": "6166427e8e726d1ba5c5a9b45f4c1a0246b8e570858ee1bcc5f557542672bea3",
+      "actual": "6166427e8e726d1ba5c5a9b45f4c1a0246b8e570858ee1bcc5f557542672bea3",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scipy_scipy-2024-08-26.json",
+      "expected": "2c48c6851a97b67104d979d2d133dd0af1ef281c6b57b0d80a282445b8ef1b1c",
+      "actual": "2c48c6851a97b67104d979d2d133dd0af1ef281c6b57b0d80a282445b8ef1b1c",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scipy_scipy-2024-09-23.json",
+      "expected": "f403fa16f0127da8a70224fde1b8687ac33c431ef2a5abbda9f4e2b9db9a3f6b",
+      "actual": "f403fa16f0127da8a70224fde1b8687ac33c431ef2a5abbda9f4e2b9db9a3f6b",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scipy_scipy-2024-10-21.json",
+      "expected": "145626c6405289ffb14c23839ca3027ab6c1937ce1518df3b30a16a4d2991687",
+      "actual": "145626c6405289ffb14c23839ca3027ab6c1937ce1518df3b30a16a4d2991687",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scipy_scipy-2024-11-18.json",
+      "expected": "2693df521014757b0da7772706ae8992327e8ffb1002ee79b5d3463ee3173a3b",
+      "actual": "2693df521014757b0da7772706ae8992327e8ffb1002ee79b5d3463ee3173a3b",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\scipy_scipy-2024-12-16.json",
+      "expected": "d90c58376e285245014538def77ddf83b1b12bc6c3f69b2f8414e324088bbd12",
+      "actual": "d90c58376e285245014538def77ddf83b1b12bc6c3f69b2f8414e324088bbd12",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\sympy_sympy-2023-07-03.json",
+      "expected": "c444e695c2230cdfa43f0e98022ae56193ae3a64835d2bdabb4c2051277b0e4b",
+      "actual": "c444e695c2230cdfa43f0e98022ae56193ae3a64835d2bdabb4c2051277b0e4b",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\sympy_sympy-2023-07-31.json",
+      "expected": "aa0a7a41f83d2289ba46c4246f005abd7d6811e31c75d0e52eda4f8d16dd6594",
+      "actual": "aa0a7a41f83d2289ba46c4246f005abd7d6811e31c75d0e52eda4f8d16dd6594",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\sympy_sympy-2023-08-28.json",
+      "expected": "fe8798b838722881477b56f9601c98ce3972ec3d5a6a730e229457ab5863cd8b",
+      "actual": "fe8798b838722881477b56f9601c98ce3972ec3d5a6a730e229457ab5863cd8b",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\sympy_sympy-2023-09-25.json",
+      "expected": "464d76a3d755697d90bdcb39c76ee076a04ffa3ad9d1dc035dc5979332928180",
+      "actual": "464d76a3d755697d90bdcb39c76ee076a04ffa3ad9d1dc035dc5979332928180",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\sympy_sympy-2023-10-23.json",
+      "expected": "10ac3c21f98b94728129b603b679412c72500e2747793995a6d9ce9421fb84a2",
+      "actual": "10ac3c21f98b94728129b603b679412c72500e2747793995a6d9ce9421fb84a2",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\sympy_sympy-2023-11-20.json",
+      "expected": "eac10639c7c6fecbfc2139f11243ad5388ecd29b05d4f0db80e70ca487a9b272",
+      "actual": "eac10639c7c6fecbfc2139f11243ad5388ecd29b05d4f0db80e70ca487a9b272",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\sympy_sympy-2023-12-18.json",
+      "expected": "42c75e8112cdc80e8d582259d2b206c16af3dc84aacadc308ed3596994c617f6",
+      "actual": "42c75e8112cdc80e8d582259d2b206c16af3dc84aacadc308ed3596994c617f6",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\sympy_sympy-2024-01-15.json",
+      "expected": "308a6be1f16d3d7a77e451a89c57a7d9373e7e09c1b8a522606a339ac5f9a6d3",
+      "actual": "308a6be1f16d3d7a77e451a89c57a7d9373e7e09c1b8a522606a339ac5f9a6d3",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\sympy_sympy-2024-02-12.json",
+      "expected": "a97c17cb509c2c2369f520c9c4ea8a5bd89c6bd270475defd1cf85df44b3945f",
+      "actual": "a97c17cb509c2c2369f520c9c4ea8a5bd89c6bd270475defd1cf85df44b3945f",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\sympy_sympy-2024-03-11.json",
+      "expected": "2a12b9fdddd2d053cc919df2b5c4b3bdbc072a2f7069172652beb707b75c4e12",
+      "actual": "2a12b9fdddd2d053cc919df2b5c4b3bdbc072a2f7069172652beb707b75c4e12",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\sympy_sympy-2024-04-08.json",
+      "expected": "700adae71adc9d67b0aacc77eaeeb9fa651bf0fd5f3cca0b3affc8975a03fcf8",
+      "actual": "700adae71adc9d67b0aacc77eaeeb9fa651bf0fd5f3cca0b3affc8975a03fcf8",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\sympy_sympy-2024-05-06.json",
+      "expected": "ae23e193e05f27fe99f2fdc49be8b7cbc4b6c994cce3782d09927c76051a934b",
+      "actual": "ae23e193e05f27fe99f2fdc49be8b7cbc4b6c994cce3782d09927c76051a934b",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\sympy_sympy-2024-06-03.json",
+      "expected": "0880e024038328da04bd211912fc96ba4f0ca68c55d119dfc30a8fa63820913c",
+      "actual": "0880e024038328da04bd211912fc96ba4f0ca68c55d119dfc30a8fa63820913c",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\sympy_sympy-2024-07-01.json",
+      "expected": "d2f57531f2781b1aec8425bd43aefe8fe63b69214c6371d73a352e843fb77f07",
+      "actual": "d2f57531f2781b1aec8425bd43aefe8fe63b69214c6371d73a352e843fb77f07",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\sympy_sympy-2024-07-29.json",
+      "expected": "76def6fe8b9299fb446a52bdb2f5201bee158e009b820ca64caeb985d10cba9d",
+      "actual": "76def6fe8b9299fb446a52bdb2f5201bee158e009b820ca64caeb985d10cba9d",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\sympy_sympy-2024-08-26.json",
+      "expected": "30b5f4550f762df8804f6e17746928e31f4eb9b690985115119844c4f4645fa1",
+      "actual": "30b5f4550f762df8804f6e17746928e31f4eb9b690985115119844c4f4645fa1",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\sympy_sympy-2024-09-23.json",
+      "expected": "94a169222a268556c750a7a30e60ad6609807a90c64daa57aacc66f4dfd4f647",
+      "actual": "94a169222a268556c750a7a30e60ad6609807a90c64daa57aacc66f4dfd4f647",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\sympy_sympy-2024-10-21.json",
+      "expected": "129942158cc99816f584b47c5b305627a811240efaba678f93f6d86d0525e993",
+      "actual": "129942158cc99816f584b47c5b305627a811240efaba678f93f6d86d0525e993",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\sympy_sympy-2024-11-18.json",
+      "expected": "a189de033b599384d426d934cd8aaed5d708cfb4ceb04d17b39632dedc0f7b59",
+      "actual": "a189de033b599384d426d934cd8aaed5d708cfb4ceb04d17b39632dedc0f7b59",
+      "match": true
+    },
+    {
+      "scope": "full",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\sympy_sympy-2024-12-16.json",
+      "expected": "5c5bc38981f4142f880c4b41dd5ce3c399e2db60d23ee87e3666ee1d35800e54",
+      "actual": "5c5bc38981f4142f880c4b41dd5ce3c399e2db60d23ee87e3666ee1d35800e54",
+      "match": true
+    },
+    {
+      "scope": "step9 output",
+      "path": "results\\graphql-robustness\\bed594cf7fdf455cbd029a73a4b2ff6c\\attribution.csv",
+      "expected": "29efb94eaa3b175f0935f65ccc32ace865ff26c80739a5ce8c60303cc45f9c8b",
+      "actual": "29efb94eaa3b175f0935f65ccc32ace865ff26c80739a5ce8c60303cc45f9c8b",
+      "match": true
+    },
+    {
+      "scope": "step9 output",
+      "path": "results\\graphql-robustness\\bed594cf7fdf455cbd029a73a4b2ff6c\\equal-repo.csv",
+      "expected": "0e0ceb95e22d5a1178936771b6564576a445a02a496dd5655a51d050c69962b4",
+      "actual": "0e0ceb95e22d5a1178936771b6564576a445a02a496dd5655a51d050c69962b4",
+      "match": true
+    },
+    {
+      "scope": "step9 output",
+      "path": "results\\graphql-robustness\\bed594cf7fdf455cbd029a73a4b2ff6c\\origins.csv",
+      "expected": "3cc924e2afb24dd20e36049c2842015af43a44bbded815cb82ca883ca20da642",
+      "actual": "3cc924e2afb24dd20e36049c2842015af43a44bbded815cb82ca883ca20da642",
+      "match": true
+    },
+    {
+      "scope": "step9 output",
+      "path": "results\\graphql-robustness\\bed594cf7fdf455cbd029a73a4b2ff6c\\repo-strata.csv",
+      "expected": "dbcd9989f0b988e88008d44a967b23a7ac8a572a0880b6a9e0174a8498f5e314",
+      "actual": "dbcd9989f0b988e88008d44a967b23a7ac8a572a0880b6a9e0174a8498f5e314",
+      "match": true
+    },
+    {
+      "scope": "step9 source",
+      "path": "scripts\\graphql_robustness.py",
+      "expected": "f356a4c78edddeaa9d315013d14902a13e0a9810891244751615192f16035992",
+      "actual": "f356a4c78edddeaa9d315013d14902a13e0a9810891244751615192f16035992",
+      "match": true
+    },
+    {
+      "scope": "step9 metrics",
+      "path": "results\\graphql-full\\54ccb9effc2747128bf2525942516725\\metrics.json",
+      "expected": "a9eed8a4394acdf936e00859113ded0b1e811204e9c2cf1e815f43d72469d3a6",
+      "actual": "a9eed8a4394acdf936e00859113ded0b1e811204e9c2cf1e815f43d72469d3a6",
+      "match": true
+    },
+    {
+      "scope": "step9 input",
+      "path": "results\\graphql-weekly\\54ccb9effc2747128bf2525942516725\\manifest.json",
+      "expected": "88bd17ead7c55b05bc740483ee04ed0952c1e61a32e947627c39b0ded1a999b9",
+      "actual": "88bd17ead7c55b05bc740483ee04ed0952c1e61a32e947627c39b0ded1a999b9",
+      "match": true
+    },
+    {
+      "scope": "test log",
+      "path": "results\\harness-runs\\20261125T102427Z-e1db44d3\\test.log",
+      "expected": "031fbc268712307a0bfe9356d284afd4f011609a866748caea9b2187732ff0f5",
+      "actual": "031fbc268712307a0bfe9356d284afd4f011609a866748caea9b2187732ff0f5",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "AGENTS.md",
+      "expected": "adb0481e13847ddfcad156fb4cdd15ac40b394642bb0d733332c06b885886de9",
+      "actual": "adb0481e13847ddfcad156fb4cdd15ac40b394642bb0d733332c06b885886de9",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "ARCHITECTURE.md",
+      "expected": "421e82f095887888a8574cad607d248f0fa311344715deafc644232ce7a6cc97",
+      "actual": "421e82f095887888a8574cad607d248f0fa311344715deafc644232ce7a6cc97",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "config\\experiment.json",
+      "expected": "bd6bdc737246f412d8ffca6bee3c215eb897b3a39acd40f7047f3ea21dcf12d4",
+      "actual": "bd6bdc737246f412d8ffca6bee3c215eb897b3a39acd40f7047f3ea21dcf12d4",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "config\\harness-policy.json",
+      "expected": "ab924e385e2b09a4aa2e5dceea9a9d5c0d364c6457d1704a5bc885dbeaae723e",
+      "actual": "ab924e385e2b09a4aa2e5dceea9a9d5c0d364c6457d1704a5bc885dbeaae723e",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "config\\pilot.json",
+      "expected": "ba5e3f78ad4d72b5a0079733f1636e1d6698bcc491045facc33a96b8dd77831a",
+      "actual": "ba5e3f78ad4d72b5a0079733f1636e1d6698bcc491045facc33a96b8dd77831a",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "docs\\experimental-protocol.md",
+      "expected": "0076bc69473bdff7aa711b02d2fdfb590671d45f9a76a13770a31860322dbd29",
+      "actual": "0076bc69473bdff7aa711b02d2fdfb590671d45f9a76a13770a31860322dbd29",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "docs\\harness\\WORKFLOW.md",
+      "expected": "0ef2119797fe2d7daacfc04f0be297b08d97cbe9af141ad67d50207654b390dd",
+      "actual": "0ef2119797fe2d7daacfc04f0be297b08d97cbe9af141ad67d50207654b390dd",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "docs\\INDEX.md",
+      "expected": "66939df7130bc77464ccb3f20c7484e540bce9ec26785f3c70bdc69e3532ca31",
+      "actual": "66939df7130bc77464ccb3f20c7484e540bce9ec26785f3c70bdc69e3532ca31",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "docs\\sources\\tawos-inventory.json",
+      "expected": "c1548ee7bbf2c7989e4f065c5b5183b4ab18594c4fefde75eb957d8a444d0ea9",
+      "actual": "c1548ee7bbf2c7989e4f065c5b5183b4ab18594c4fefde75eb957d8a444d0ea9",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "scripts\\audit_gharchive_week.py",
+      "expected": "b1843fa880c0c9aeeb876a97408c8f55c7f5d1c14b44c9fc255c7f0ab5e57815",
+      "actual": "b1843fa880c0c9aeeb876a97408c8f55c7f5d1c14b44c9fc255c7f0ab5e57815",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "scripts\\audit_graphql_snapshot.py",
+      "expected": "a3b33e1423e8581404028c6885ee6c3392979c56c273a8f64d7761a35f5a9663",
+      "actual": "a3b33e1423e8581404028c6885ee6c3392979c56c273a8f64d7761a35f5a9663",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "scripts\\audit_project_assignment.py",
+      "expected": "53a301e9cbfcdde869f136cee79bebf6173b804ff102256269f3c179edbec9b7",
+      "actual": "53a301e9cbfcdde869f136cee79bebf6173b804ff102256269f3c179edbec9b7",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "scripts\\audit_project_context.py",
+      "expected": "56a55b0cfd7c4803b7fbc3d173fa6f87b05c0f2c05222ffc491ad8859ac7c447",
+      "actual": "56a55b0cfd7c4803b7fbc3d173fa6f87b05c0f2c05222ffc491ad8859ac7c447",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "scripts\\audit_tawos.py",
+      "expected": "cf96fbdb0d04d3e164141fc98900b89c91c0425f1985f42042806301e49a451b",
+      "actual": "cf96fbdb0d04d3e164141fc98900b89c91c0425f1985f42042806301e49a451b",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "scripts\\benchmark_issue_timelines.py",
+      "expected": "d36ff5095f7d52ed923751dea14e08f3ddbf5230a38bf218bdc8e251b23f3940",
+      "actual": "d36ff5095f7d52ed923751dea14e08f3ddbf5230a38bf218bdc8e251b23f3940",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "scripts\\check_env.py",
+      "expected": "28ead7d1b62f08f60da0d9401a2895935f1bf01e413fe7cc6b8bce1d1de6af74",
+      "actual": "28ead7d1b62f08f60da0d9401a2895935f1bf01e413fe7cc6b8bce1d1de6af74",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "scripts\\check_pilot.py",
+      "expected": "0e1fa3765c44c92d3999953644122a5a064a0e7062638dc9a2847fe18433a78c",
+      "actual": "0e1fa3765c44c92d3999953644122a5a064a0e7062638dc9a2847fe18433a78c",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "scripts\\check_preprocessing.py",
+      "expected": "4b9e1307039892c62a78d75334bcceb509a5c48965506e599ef8b85d3df50d1e",
+      "actual": "4b9e1307039892c62a78d75334bcceb509a5c48965506e599ef8b85d3df50d1e",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "scripts\\collect_gharchive.py",
+      "expected": "8d08658b5d5637b593bb1abef788bd439a5553c4b6d531694399059047ea0f97",
+      "actual": "8d08658b5d5637b593bb1abef788bd439a5553c4b6d531694399059047ea0f97",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "scripts\\collect_issue_timelines.py",
+      "expected": "b49e3e33c4e309bf3a6bf8a6e1cc35a9ab7a0385e640de492f69dcd424c874a8",
+      "actual": "b49e3e33c4e309bf3a6bf8a6e1cc35a9ab7a0385e640de492f69dcd424c874a8",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "scripts\\collect_issue_timelines_batch.py",
+      "expected": "099676440bf487b4eddec7388e20237bbfe314b47421ab952404c5026fff456b",
+      "actual": "099676440bf487b4eddec7388e20237bbfe314b47421ab952404c5026fff456b",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "scripts\\diagnose_graphql_coverage.py",
+      "expected": "61176c9b70d0dd07404ff0056b221b05d9280db4029d039a74d95feb2fe79fad",
+      "actual": "61176c9b70d0dd07404ff0056b221b05d9280db4029d039a74d95feb2fe79fad",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "scripts\\harness.py",
+      "expected": "967785ef906b718499cfa4596be300370568f2f2b3138e18b4dffe9e012fd7e1",
+      "actual": "967785ef906b718499cfa4596be300370568f2f2b3138e18b4dffe9e012fd7e1",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "scripts\\prepare_graphql_volume.py",
+      "expected": "581db2f58a423795548e12caa1cf55bed58a432033ced714da479564b6f6ace2",
+      "actual": "581db2f58a423795548e12caa1cf55bed58a432033ced714da479564b6f6ace2",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "scripts\\probe_github_graphql.py",
+      "expected": "04a1d18f522101e7e821292d0ab1e08aa1157a83e8a0fc9ce04344b1aca5d7b2",
+      "actual": "04a1d18f522101e7e821292d0ab1e08aa1157a83e8a0fc9ce04344b1aca5d7b2",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "scripts\\run_graphql_volume.py",
+      "expected": "df0f4ef2f4b0eba603b000dd37043f2d54341fd05bf35383084d32160b9383ce",
+      "actual": "df0f4ef2f4b0eba603b000dd37043f2d54341fd05bf35383084d32160b9383ce",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "scripts\\run_pilot.py",
+      "expected": "ba65534f75365cebfb0ab27730beab7310e60bf7ae096458c00c4838422e6240",
+      "actual": "ba65534f75365cebfb0ab27730beab7310e60bf7ae096458c00c4838422e6240",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "scripts\\sample_github_sources.py",
+      "expected": "33c97441ba085ea4d348b4fa6a5e713d058f3f0e17b588e430aa702b9991f18f",
+      "actual": "33c97441ba085ea4d348b4fa6a5e713d058f3f0e17b588e430aa702b9991f18f",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "scripts\\verify_graphql_controls.py",
+      "expected": "73795f9a58719d912fdc5eb4b39184f099b5021ed16ed357b7dd042107d5ec7c",
+      "actual": "73795f9a58719d912fdc5eb4b39184f099b5021ed16ed357b7dd042107d5ec7c",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "src\\cohort.py",
+      "expected": "cf09a143b09f0bdf21082412d33e6a4cd8ccc443c326d144406b4e5bf1eb6e17",
+      "actual": "cf09a143b09f0bdf21082412d33e6a4cd8ccc443c326d144406b4e5bf1eb6e17",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "src\\evaluation.py",
+      "expected": "363f2ca7ea6b0ffb0e71c54b0f9dc226a304b486ab644a4090e2280a37bb2c30",
+      "actual": "363f2ca7ea6b0ffb0e71c54b0f9dc226a304b486ab644a4090e2280a37bb2c30",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "src\\forecast.py",
+      "expected": "8d7b8f604e645f594f0e7a620a3d847883a9724670f6da49d135e9bbda6a1603",
+      "actual": "8d7b8f604e645f594f0e7a620a3d847883a9724670f6da49d135e9bbda6a1603",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "src\\preprocess.py",
+      "expected": "1949117a0f7238fc5cfd3a7c0f44e1073f797d75d7e4c6049f25beb4382e888e",
+      "actual": "1949117a0f7238fc5cfd3a7c0f44e1073f797d75d7e4c6049f25beb4382e888e",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "src\\tawos_input.py",
+      "expected": "459e32804e29f081f0c112ad86efa5950aaeac6886cd5e79ebedca0057ed1367",
+      "actual": "459e32804e29f081f0c112ad86efa5950aaeac6886cd5e79ebedca0057ed1367",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "src\\volume_scores.py",
+      "expected": "ff07a2d32886c9d992481f2546e3923ba8977bcca3f755dd868cf58e4b43d434",
+      "actual": "ff07a2d32886c9d992481f2546e3923ba8977bcca3f755dd868cf58e4b43d434",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "tests\\test_cohort.py",
+      "expected": "7858d7618a722fbac3e1d00601a079786b7a0473571646e0805a23605394e9cc",
+      "actual": "7858d7618a722fbac3e1d00601a079786b7a0473571646e0805a23605394e9cc",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "tests\\test_forecast.py",
+      "expected": "89d3ce3b01377dc77a63e44d53973f4e1f9c698c645f6af0bbf60a9291b48db5",
+      "actual": "89d3ce3b01377dc77a63e44d53973f4e1f9c698c645f6af0bbf60a9291b48db5",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "tests\\test_graphql_batch.py",
+      "expected": "c92e4149e32676fee77d9e6fba6aa182db0a7658fe8e9a45e55edc7e988fef7b",
+      "actual": "c92e4149e32676fee77d9e6fba6aa182db0a7658fe8e9a45e55edc7e988fef7b",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "tests\\test_graphql_offline_runner.py",
+      "expected": "df972cf391c24d729f09e90f162f2eb94b3d58a2dd014d656a1d8d3147514962",
+      "actual": "df972cf391c24d729f09e90f162f2eb94b3d58a2dd014d656a1d8d3147514962",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "tests\\test_graphql_volume.py",
+      "expected": "e3d6148c7585550e8565216523ce7e9de3afeaa6fc01fe33ddbe4e5776110e69",
+      "actual": "e3d6148c7585550e8565216523ce7e9de3afeaa6fc01fe33ddbe4e5776110e69",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "tests\\test_harness.py",
+      "expected": "dd00e8f35926c9cdff8202068012fb10d1534d8c80980c9eb805a01788d819ff",
+      "actual": "dd00e8f35926c9cdff8202068012fb10d1534d8c80980c9eb805a01788d819ff",
+      "match": true
+    },
+    {
+      "scope": "archived sources",
+      "path": "tests\\test_issue_history.py",
+      "expected": "bdfc31d74dc7191db301f95f4bdf91cc81834027c4ce159a503c1b36e0910642",
+      "actual": "bdfc31d74dc7191db301f95f4bdf91cc81834027c4ce159a503c1b36e0910642",
+      "match": true
+    },
+    {
+      "scope": "archived replay",
+      "path": "results\\harness-runs\\graphql11-d0faf36cc6174b2a8ddfd619ca801c25\\replay\\equal_repo.json",
+      "expected": "f5060f91ecdfe81d9e967df591eb28adb00f7c8dbd10955d28bed40628a16d5a",
+      "actual": "f5060f91ecdfe81d9e967df591eb28adb00f7c8dbd10955d28bed40628a16d5a",
+      "match": true
+    },
+    {
+      "scope": "archived replay",
+      "path": "results\\harness-runs\\graphql11-d0faf36cc6174b2a8ddfd619ca801c25\\replay\\metrics.json",
+      "expected": "4a0b4a91719bbb4b3760b40439a0fc8604821b5c257daa64a9db263c9294a643",
+      "actual": "4a0b4a91719bbb4b3760b40439a0fc8604821b5c257daa64a9db263c9294a643",
+      "match": true
+    },
+    {
+      "scope": "archived replay",
+      "path": "results\\harness-runs\\graphql11-d0faf36cc6174b2a8ddfd619ca801c25\\replay\\plan.json",
+      "expected": "9962bcb31018d7a564211a9991ef1699a0d6b576ca1b56c8ba8374a19d979da2",
+      "actual": "9962bcb31018d7a564211a9991ef1699a0d6b576ca1b56c8ba8374a19d979da2",
+      "match": true
+    },
+    {
+      "scope": "archived replay",
+      "path": "results\\harness-runs\\graphql11-d0faf36cc6174b2a8ddfd619ca801c25\\replay\\progress.log",
+      "expected": "aa4b6569150332f7295ee7ba51ae7825be27c26d019a0abfb3142b5f303abe3e",
+      "actual": "aa4b6569150332f7295ee7ba51ae7825be27c26d019a0abfb3142b5f303abe3e",
+      "match": true
+    },
+    {
+      "scope": "archived replay",
+      "path": "results\\harness-runs\\graphql11-d0faf36cc6174b2a8ddfd619ca801c25\\replay\\scikit-learn_scikit-learn-2023-12-18.json",
+      "expected": "f0e6c78ebc001385ea86cd7fc0e3639f70adb7f21a547176ebfe79a76219f551",
+      "actual": "f0e6c78ebc001385ea86cd7fc0e3639f70adb7f21a547176ebfe79a76219f551",
+      "match": true
+    },
+    {
+      "scope": "archived replay",
+      "path": "results\\harness-runs\\graphql11-d0faf36cc6174b2a8ddfd619ca801c25\\replay\\scikit-learn_scikit-learn-2024-03-11.json",
+      "expected": "2c08c56ce05f2edb9d21054442e971dd5c45ebf8ff7d663f7443c4315307a678",
+      "actual": "2c08c56ce05f2edb9d21054442e971dd5c45ebf8ff7d663f7443c4315307a678",
+      "match": true
+    },
+    {
+      "scope": "archived replay",
+      "path": "results\\harness-runs\\graphql11-d0faf36cc6174b2a8ddfd619ca801c25\\replay\\scikit-learn_scikit-learn-2024-07-01.json",
+      "expected": "59b41960840d07daa2e5e0ef6340a4351f7f944c41b3c4dea05073eabdb5b5e9",
+      "actual": "59b41960840d07daa2e5e0ef6340a4351f7f944c41b3c4dea05073eabdb5b5e9",
+      "match": true
+    },
+    {
+      "scope": "QA candidate table",
+      "path": "results\\graphql-qa\\9a8c5afa89c041be89be4f14d701c11c\\verified\\repository-qa.csv",
+      "expected": "4e9d1a4b22b18ad776335c50ff1895089922808d8376e914fb86308b74f829e5",
+      "actual": "4e9d1a4b22b18ad776335c50ff1895089922808d8376e914fb86308b74f829e5",
+      "match": true
+    },
+    {
+      "scope": "QA script",
+      "path": "scripts\\audit_graphql_snapshot.py",
+      "expected": "a3b33e1423e8581404028c6885ee6c3392979c56c273a8f64d7761a35f5a9663",
+      "actual": "a3b33e1423e8581404028c6885ee6c3392979c56c273a8f64d7761a35f5a9663",
+      "match": true
+    },
+    {
+      "scope": "LaTeX ZIP",
+      "path": "latex-review-20261129\\finalterm2026_qlda_final.zip",
+      "expected": "e3a6b6efe109ae0309efc68d748df970c3a14561aaf0bf980a278bdead6c506f",
+      "actual": "e3a6b6efe109ae0309efc68d748df970c3a14561aaf0bf980a278bdead6c506f",
+      "match": true
+    }
+  ]
+}

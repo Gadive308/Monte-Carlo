@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "repo": "numpy/numpy",
+      "origin": "2024-07-01",
+      "B": 5,
+      "status": "insufficient_history"
+    },
+    {
+      "repo": "numpy/numpy",
+      "origin": "2024-07-01",
+      "B": 10,
+      "status": "insufficient_history"
+    },
+    {
+      "repo": "numpy/numpy",
+      "origin": "2024-07-01",
+      "B": 20,
+      "status": "insufficient_history"
+    }
+  ],
+  "sha256": "4070e8e48922a74fc8c9bdd70a4a1f66cdc869b9a3a6f0bcf33ad710d2a40ec3"
+}

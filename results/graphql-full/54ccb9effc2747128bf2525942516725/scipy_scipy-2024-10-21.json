@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "repo": "scipy/scipy",
+      "origin": "2024-10-21",
+      "B": 5,
+      "status": "insufficient_history"
+    },
+    {
+      "repo": "scipy/scipy",
+      "origin": "2024-10-21",
+      "B": 10,
+      "status": "insufficient_history"
+    },
+    {
+      "repo": "scipy/scipy",
+      "origin": "2024-10-21",
+      "B": 20,
+      "status": "insufficient_history"
+    }
+  ],
+  "sha256": "7e0af177a2e74fdc8b5484bc753bdba54106c9e5a84746d8b25dd45096e8b6c9"
+}

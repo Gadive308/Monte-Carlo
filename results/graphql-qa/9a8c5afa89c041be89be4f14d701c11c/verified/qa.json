@@ -1,0 +1,134 @@
+{
+  "raw_aliases_reconciled_to_committed_page": [
+    [
+      902,
+      "i17",
+      "matplotlib/matplotlib",
+      1793
+    ],
+    [
+      902,
+      "i14",
+      "matplotlib/matplotlib",
+      1788
+    ],
+    [
+      902,
+      "i18",
+      "matplotlib/matplotlib",
+      1805
+    ],
+    [
+      902,
+      "i16",
+      "matplotlib/matplotlib",
+      1792
+    ],
+    [
+      902,
+      "i13",
+      "matplotlib/matplotlib",
+      1781
+    ],
+    [
+      902,
+      "i19",
+      "matplotlib/matplotlib",
+      1806
+    ],
+    [
+      902,
+      "i12",
+      "matplotlib/matplotlib",
+      1776
+    ],
+    [
+      902,
+      "i15",
+      "matplotlib/matplotlib",
+      1789
+    ]
+  ],
+  "chain_sha256": "879503768c18b0098285cb2b5160c0fd4d5387eb3cb915601675656f0e57ff57",
+  "batches": 3036,
+  "pages": 86830,
+  "links": 86830,
+  "issues": 85965,
+  "unique_event_ids": 79636,
+  "reasons": {
+    "COMPLETED": 73521,
+    "NOT_PLANNED": 2716,
+    "DUPLICATE": 61
+  },
+  "controls": [
+    [
+      "matplotlib/matplotlib",
+      19723,
+      4,
+      0
+    ],
+    [
+      "matplotlib/matplotlib",
+      25967,
+      1,
+      0
+    ],
+    [
+      "matplotlib/matplotlib",
+      26734,
+      1,
+      0
+    ],
+    [
+      "numpy/numpy",
+      24451,
+      1,
+      0
+    ],
+    [
+      "pandas-dev/pandas",
+      56652,
+      1,
+      0
+    ],
+    [
+      "pandas-dev/pandas",
+      56676,
+      1,
+      0
+    ],
+    [
+      "pandas-dev/pandas",
+      56728,
+      1,
+      0
+    ],
+    [
+      "scikit-learn/scikit-learn",
+      2896,
+      1,
+      0
+    ],
+    [
+      "scipy/scipy",
+      19634,
+      3,
+      0
+    ],
+    [
+      "sympy/sympy",
+      26022,
+      0,
+      0
+    ]
+  ],
+  "anchor_checks": {
+    "inferred_agrees": 52,
+    "near": 37,
+    "exact": 15
+  },
+  "transfer_sensitivity": {
+    "study": 9340
+  },
+  "script_sha256": "a3b33e1423e8581404028c6885ee6c3392979c56c273a8f64d7761a35f5a9663"
+}

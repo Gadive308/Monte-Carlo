@@ -1,0 +1,206 @@
+[
+  {
+    "label": "cv/low/w16/p80_pinball",
+    "calculated": 0.18118686868686867,
+    "published": 0.181,
+    "match": true
+  },
+  {
+    "label": "cv/mid/w16/p80_pinball",
+    "calculated": 0.125,
+    "published": 0.125,
+    "match": true
+  },
+  {
+    "label": "cv/mid/all/p80_pinball",
+    "calculated": 0.125,
+    "published": 0.125,
+    "match": true
+  },
+  {
+    "label": "cv/mid/w4/p80_pinball",
+    "calculated": 0.35,
+    "published": 0.35,
+    "match": true
+  },
+  {
+    "label": "shift/stable/all/p80_common_coverage",
+    "calculated": 0.8333333333333334,
+    "published": 0.8333,
+    "match": true
+  },
+  {
+    "label": "shift/up/all/p80_common_coverage",
+    "calculated": 1,
+    "published": 1,
+    "match": true
+  },
+  {
+    "label": "stability/28_weeks/all/p80_common_coverage",
+    "calculated": 0.9166666666666666,
+    "published": 0.9167,
+    "match": true
+  },
+  {
+    "label": "stability/28_weeks/all/p80_pinball",
+    "calculated": 0.16666666666666666,
+    "published": 0.167,
+    "match": true
+  },
+  {
+    "label": "year/2023/all/p80_common_coverage",
+    "calculated": 0.6857142857142857,
+    "published": 0.6857,
+    "match": true
+  },
+  {
+    "label": "year/2024/all/p80_common_coverage",
+    "calculated": 0.9166666666666666,
+    "published": 0.9167,
+    "match": true
+  },
+  {
+    "label": "year/2023/all/p80_pinball",
+    "calculated": 0.46571428571428575,
+    "published": 0.466,
+    "match": true
+  },
+  {
+    "label": "year/2024/all/p80_pinball",
+    "calculated": 0.175,
+    "published": 0.175,
+    "match": true
+  },
+  {
+    "label": "cv/mid/all/p80_common_coverage",
+    "calculated": 0.875,
+    "published": 0.875,
+    "match": true
+  },
+  {
+    "label": "cv/mid/w4/p80_common_coverage",
+    "calculated": 0.875,
+    "published": 0.875,
+    "match": true
+  },
+  {
+    "label": "cv/mid/w8/p80_common_coverage",
+    "calculated": 0.875,
+    "published": 0.875,
+    "match": true
+  },
+  {
+    "label": "cv/mid/w12/p80_common_coverage",
+    "calculated": 0.875,
+    "published": 0.875,
+    "match": true
+  },
+  {
+    "label": "cv/mid/w16/p80_common_coverage",
+    "calculated": 0.875,
+    "published": 0.875,
+    "match": true
+  },
+  {
+    "label": "missing in 2024 H2",
+    "calculated": 47,
+    "published": 47,
+    "match": true
+  },
+  {
+    "label": "pandas-dev/pandas/2023Q1 median",
+    "calculated": 39,
+    "published": 39,
+    "match": true
+  },
+  {
+    "label": "pandas-dev/pandas/2023Q1 count",
+    "calculated": 13,
+    "published": 13,
+    "match": true
+  },
+  {
+    "label": "pandas-dev/pandas/2024Q4 median",
+    "calculated": 12.0,
+    "published": 12,
+    "match": true
+  },
+  {
+    "label": "pandas-dev/pandas/2024Q4 count",
+    "calculated": 10,
+    "published": 10,
+    "match": true
+  },
+  {
+    "label": "matplotlib/matplotlib/2023Q2 median",
+    "calculated": 17,
+    "published": 17,
+    "match": true
+  },
+  {
+    "label": "matplotlib/matplotlib/2023Q2 count",
+    "calculated": 13,
+    "published": 13,
+    "match": true
+  },
+  {
+    "label": "matplotlib/matplotlib/2023Q4 median",
+    "calculated": 7,
+    "published": 7,
+    "match": true
+  },
+  {
+    "label": "matplotlib/matplotlib/2023Q4 count",
+    "calculated": 13,
+    "published": 13,
+    "match": true
+  },
+  {
+    "label": "Pandas Q1",
+    "calculated": 20.0,
+    "published": 20,
+    "match": true
+  },
+  {
+    "label": "Pandas Q3",
+    "calculated": 38.25,
+    "published": 38.25,
+    "match": true
+  },
+  {
+    "label": "Pandas high outliers",
+    "calculated": 6,
+    "published": 6,
+    "match": true
+  },
+  {
+    "label": "SciPy outliers",
+    "calculated": 0,
+    "published": 0,
+    "match": true
+  },
+  {
+    "label": "calendar 2y candidates",
+    "calculated": 9340,
+    "published": 9340,
+    "match": true
+  },
+  {
+    "label": "calendar edges",
+    "calculated": 16,
+    "published": 16,
+    "match": true
+  },
+  {
+    "label": "candidate issues with transfer",
+    "calculated": 4,
+    "published": 4,
+    "match": true
+  },
+  {
+    "label": "pilot rows",
+    "calculated": 54,
+    "published": 54,
+    "match": true
+  }
+]

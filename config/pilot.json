@@ -1,0 +1,7 @@
+{
+  "project": "TIMOB",
+  "origin_grid_indices": [0, 31, 62],
+  "selection_reason": "Reuse the TIMOB project traced to source logs in step 5. Use the first, middle and final dates of the prespecified 63-origin calendar grid, regardless of forecast errors.",
+  "target_sizes_source": "experiment.json",
+  "methods_source": "experiment.json"
+}

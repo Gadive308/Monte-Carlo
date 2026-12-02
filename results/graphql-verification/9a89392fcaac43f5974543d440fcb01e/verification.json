@@ -1,0 +1,182 @@
+{
+  "controls": 10,
+  "pages": 12,
+  "cost": 12,
+  "counts": {
+    "ClosedEvent": 9,
+    "COMPLETED": 8,
+    "non_null_duplicate": 0,
+    "ReopenedEvent": 2,
+    "NOT_PLANNED": 1
+  },
+  "input_sha256": {
+    "numpy-24451-1.json": "17f6d6a223621a25beb4726d1619ff89c3ff97ee864c020713bad83fdb146b4d",
+    "scipy-19634-1.json": "a731bb2fcc6f8a8cbae75bc90efb5af2f558415ce9f6acc1958f85e6656528e6",
+    "scipy-19634-2.json": "2b46355f752e1b3db2b9b40d8191c3c39ff1c7bf1028647f812240e276d15295",
+    "pandas-dev-56728-1.json": "1733b0b98f34d03ef712fcc0e0bf10281854061a0d90404162143a1b1328fccc",
+    "pandas-dev-56676-1.json": "98fcfb88164b6c5fac5a95aff5bc0c2007ffda0ff4829f1c40b2cb6231082f76",
+    "pandas-dev-56652-1.json": "2ad05862436c56183e1e168e74789edcf62ae9c4518aac6d20f96281d8276ac6",
+    "matplotlib-19723-1.json": "ef7203bfb342342271c154c14332aeeac979d8934b8849ab45d7d606f3e7c018",
+    "matplotlib-19723-2.json": "c09b2fc0f310f6ff40ff59f18a229e0287e8bc8726e63650ffae5f9afdca011c",
+    "matplotlib-26734-1.json": "f99f843c171a9e986695ed952100c3018336e03e5ed32d2b91bc6e4f98184c61",
+    "matplotlib-25967-1.json": "01d621cbac3a6cf02709fd67194238339c7ce08d20046e2566548edbf41c5228",
+    "sympy-26022-1.json": "2e9b39f511c15b76064cb2c9429d886159a89dce0107526046f8455dbe085691",
+    "scikit-learn-2896-1.json": "2be3bfd18aa5fd41101447bd89845e04f686015c82dae45d85ee9f8b2ef6f786"
+  },
+  "traces": [
+    {
+      "repo": "numpy/numpy",
+      "number": 24451,
+      "events": [
+        {
+          "__typename": "ClosedEvent",
+          "id": "CE_lADOAA3dP85uret2zwAAAAKmcgwR",
+          "createdAt": "2024-01-03T19:20:08Z",
+          "stateReason": "COMPLETED",
+          "duplicateOf": null
+        }
+      ],
+      "pages": 1,
+      "rest_discussion": false
+    },
+    {
+      "repo": "scipy/scipy",
+      "number": 19634,
+      "events": [
+        {
+          "__typename": "ClosedEvent",
+          "id": "CE_lADOABZIoc54pzyAzwAAAAKn2aaf",
+          "createdAt": "2024-01-05T23:22:24Z",
+          "stateReason": "COMPLETED",
+          "duplicateOf": null
+        },
+        {
+          "__typename": "ReopenedEvent",
+          "id": "REE_lADOABZIoc54pzyAzwAAAAKn2dY1",
+          "createdAt": "2024-01-05T23:24:46Z"
+        }
+      ],
+      "pages": 2,
+      "rest_discussion": false
+    },
+    {
+      "repo": "pandas-dev/pandas",
+      "number": 56728,
+      "events": [
+        {
+          "__typename": "ClosedEvent",
+          "id": "CE_lADOAA0YD857FCn2zwAAAAKm0LJK",
+          "createdAt": "2024-01-04T11:24:41Z",
+          "stateReason": "COMPLETED",
+          "duplicateOf": null
+        }
+      ],
+      "pages": 1,
+      "rest_discussion": false
+    },
+    {
+      "repo": "pandas-dev/pandas",
+      "number": 56676,
+      "events": [
+        {
+          "__typename": "ClosedEvent",
+          "id": "CE_lADOAA0YD856uqjqzwAAAAKnubdo",
+          "createdAt": "2024-01-05T18:08:23Z",
+          "stateReason": "COMPLETED",
+          "duplicateOf": null
+        }
+      ],
+      "pages": 1,
+      "rest_discussion": false
+    },
+    {
+      "repo": "pandas-dev/pandas",
+      "number": 56652,
+      "events": [
+        {
+          "__typename": "ClosedEvent",
+          "id": "CE_lADOAA0YD856rEt-zwAAAAKmbbB_",
+          "createdAt": "2024-01-03T18:41:24Z",
+          "stateReason": "COMPLETED",
+          "duplicateOf": null
+        }
+      ],
+      "pages": 1,
+      "rest_discussion": false
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "number": 19723,
+      "events": [
+        {
+          "__typename": "ClosedEvent",
+          "id": "CE_lADOABUios4xsOBCzwAAAAKlgRTn",
+          "createdAt": "2024-01-02T01:47:42Z",
+          "stateReason": "NOT_PLANNED",
+          "duplicateOf": null
+        },
+        {
+          "__typename": "ReopenedEvent",
+          "id": "REE_lADOABUios4xsOBCzwAAAAKllVIc",
+          "createdAt": "2024-01-02T08:14:39Z"
+        }
+      ],
+      "pages": 2,
+      "rest_discussion": false
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "number": 26734,
+      "events": [
+        {
+          "__typename": "ClosedEvent",
+          "id": "CE_lADOABUios5wsoE9zwAAAAKmYNTp",
+          "createdAt": "2024-01-03T16:58:38Z",
+          "stateReason": "COMPLETED",
+          "duplicateOf": null
+        }
+      ],
+      "pages": 1,
+      "rest_discussion": false
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "number": 25967,
+      "events": [
+        {
+          "__typename": "ClosedEvent",
+          "id": "CE_lADOABUios5mxY3dzwAAAAKnvacn",
+          "createdAt": "2024-01-05T18:40:07Z",
+          "stateReason": "COMPLETED",
+          "duplicateOf": null
+        }
+      ],
+      "pages": 1,
+      "rest_discussion": false
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 26022,
+      "events": [],
+      "pages": 1,
+      "rest_discussion": true
+    },
+    {
+      "repo": "scikit-learn/scikit-learn",
+      "number": 2896,
+      "events": [
+        {
+          "__typename": "ClosedEvent",
+          "id": "CE_lADOAAzd1s4Br-JuzwAAAAKm-o9S",
+          "createdAt": "2024-01-04T15:26:44Z",
+          "stateReason": "COMPLETED",
+          "duplicateOf": null
+        }
+      ],
+      "pages": 1,
+      "rest_discussion": false
+    }
+  ],
+  "rest_time_comparison": "PASS",
+  "resume_after_each_page": "PASS"
+}

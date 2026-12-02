@@ -1,0 +1,32 @@
+{
+  "matplotlib/matplotlib": {
+    "conditional_weeks": 91,
+    "conditional_hist": 9,
+    "conditional_pilot": 3
+  },
+  "numpy/numpy": {
+    "conditional_weeks": 90,
+    "conditional_hist": 11,
+    "conditional_pilot": 5
+  },
+  "pandas-dev/pandas": {
+    "conditional_weeks": 100,
+    "conditional_hist": 14,
+    "conditional_pilot": 7
+  },
+  "scikit-learn/scikit-learn": {
+    "conditional_weeks": 103,
+    "conditional_hist": 14,
+    "conditional_pilot": 8
+  },
+  "scipy/scipy": {
+    "conditional_weeks": 87,
+    "conditional_hist": 11,
+    "conditional_pilot": 4
+  },
+  "sympy/sympy": {
+    "conditional_weeks": 96,
+    "conditional_hist": 11,
+    "conditional_pilot": 5
+  }
+}

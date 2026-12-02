@@ -1,0 +1,35 @@
+test_all_zero_history (test_forecast.ForecastTests.test_all_zero_history) ... ok
+test_baseline_uses_all_weeks_and_only_returns_a_point (test_forecast.ForecastTests.test_baseline_uses_all_weeks_and_only_returns_a_point) ... ok
+test_consecutive_history_and_warmup (test_forecast.ForecastTests.test_consecutive_history_and_warmup) ... ok
+test_constant_matches_hand_calculation_all_methods (test_forecast.ForecastTests.test_constant_matches_hand_calculation_all_methods) ... ok
+test_future_and_other_projects_cannot_change_forecast (test_forecast.ForecastTests.test_future_and_other_projects_cannot_change_forecast) ... ok
+test_known_seed_draws_include_zero_weeks_and_censored_paths (test_forecast.ForecastTests.test_known_seed_draws_include_zero_weeks_and_censored_paths) ... ok
+test_nonzero_history_but_all_runs_exceed_cap (test_forecast.ForecastTests.test_nonzero_history_but_all_runs_exceed_cap) ... ok
+test_reproducible_seed_and_ordered_quantiles (test_forecast.ForecastTests.test_reproducible_seed_and_ordered_quantiles) ... ok
+test_rolling_windows_have_exact_boundaries (test_forecast.ForecastTests.test_rolling_windows_have_exact_boundaries) ... ok
+test_competing_event_and_unissued_deadline (test_forecast.ObservationTests.test_competing_event_and_unissued_deadline) ... ok
+test_first_week_zero_followup_and_inclusive_deadline (test_forecast.ObservationTests.test_first_week_zero_followup_and_inclusive_deadline) ... ok
+test_gap_stops_followup_even_if_target_eventually_appears (test_forecast.ObservationTests.test_gap_stops_followup_even_if_target_eventually_appears) ... ok
+test_commit_batch_and_resume (test_graphql_batch.BatchTest.test_commit_batch_and_resume) ... ok
+test_discovery_first (test_graphql_batch.BatchTest.test_discovery_first) ... ok
+test_graphql_error_no_progress (test_graphql_batch.BatchTest.test_graphql_error_no_progress) ... ok
+test_invalid_later_page_rolls_back_whole_batch (test_graphql_batch.BatchTest.test_invalid_later_page_rolls_back_whole_batch) ... ok
+test_missing_issue_no_progress (test_graphql_batch.BatchTest.test_missing_issue_no_progress) ... ok
+test_query_aliases_and_cursors (test_graphql_batch.BatchTest.test_query_aliases_and_cursors) ... ok
+test_small_first_page_keeps_full_fields_and_continuation (test_graphql_batch.BatchTest.test_small_first_page_keeps_full_fields_and_continuation) ... ok
+test_complete_synthetic_grid_and_validation (test_graphql_offline_runner.OfflineVolume.test_complete_synthetic_grid_and_validation) ... <frozen runpy>:130: RuntimeWarning: 'scripts.prepare_graphql_volume' found in sys.modules after import of package 'scripts', but prior to execution of 'scripts.prepare_graphql_volume'; this may result in unpredictable behaviour
+ok
+test_first_completion_before_window_not_recounted (test_graphql_offline_runner.OfflineVolume.test_first_completion_before_window_not_recounted) ... ok
+test_locked_retrospective_adapter (test_graphql_offline_runner.OfflineVolume.test_locked_retrospective_adapter) ... ok
+test_pilot_uses_calendar_only (test_graphql_offline_runner.OfflineVolume.test_pilot_uses_calendar_only) ... ok
+test_pinball_uses_identical_origins_per_quantile (test_graphql_offline_runner.OfflineVolume.test_pinball_uses_identical_origins_per_quantile) ... ok
+test_temporal_isolation_boundary_and_resume (test_graphql_offline_runner.OfflineVolume.test_temporal_isolation_boundary_and_resume) ... ok
+test_transferred_id_and_broken_pagination (test_graphql_offline_runner.OfflineVolume.test_transferred_id_and_broken_pagination) ... ok
+test_reopen_and_unknown_prior (test_graphql_volume.FirstCompletionTests.test_reopen_and_unknown_prior) ... ok
+test_uncertified_week_is_blank (test_graphql_volume.FirstCompletionTests.test_uncertified_week_is_blank) ... ok
+test_cv_excludes_origin_and_missing_week (test_graphql_volume.GraphVolumeTests.test_cv_excludes_origin_and_missing_week) ... ok
+test_inventory_keeps_old_open_or_reopened_issues (test_graphql_volume.GraphVolumeTests.test_inventory_keeps_old_open_or_reopened_issues) ... ok
+test_partial_response_retains_cursor (test_graphql_volume.GraphVolumeTests.test_partial_response_retains_cursor) ... ok
+test_scoring_denominators_and_censoring (test_graphql_volume.GraphVolumeTests.test_scoring_denominators_and_censoring) ... ok
+Ran 32 tests in 0.683s
+OK

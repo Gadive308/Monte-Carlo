@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "repo": "pandas-dev/pandas",
+      "origin": "2024-12-16",
+      "B": 5,
+      "status": "insufficient_history"
+    },
+    {
+      "repo": "pandas-dev/pandas",
+      "origin": "2024-12-16",
+      "B": 10,
+      "status": "insufficient_history"
+    },
+    {
+      "repo": "pandas-dev/pandas",
+      "origin": "2024-12-16",
+      "B": 20,
+      "status": "insufficient_history"
+    }
+  ],
+  "sha256": "464f1663b5e0e86f34921b6b55266af45f21025dfd68392bf207c74b4849a5f4"
+}

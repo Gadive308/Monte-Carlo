@@ -1,0 +1,15 @@
+{
+  "weekly.csv": "8fb0e03ff1f3d658c9b152c13ddbdd8cb5f47d3f3e266ed9b7a37e5c9dfeca58",
+  "events.csv": "390045ccf0b989e284d354c3ac53cb13f7c9eff247233aea5aa08c52fda70ffa",
+  "coverage-impact.json": "06c6a7b0b6ab84b8c39af35138f8c8fb1ae96584811db62d3f5d6e5d10d65309",
+  "attribution.csv": "29efb94eaa3b175f0935f65ccc32ace865ff26c80739a5ce8c60303cc45f9c8b",
+  "equal-repo.csv": "0e0ceb95e22d5a1178936771b6564576a445a02a496dd5655a51d050c69962b4",
+  "origins.csv": "3cc924e2afb24dd20e36049c2842015af43a44bbded815cb82ca883ca20da642",
+  "repo-strata.csv": "dbcd9989f0b988e88008d44a967b23a7ac8a572a0880b6a9e0174a8498f5e314",
+  "equal_repo.json": "f5060f91ecdfe81d9e967df591eb28adb00f7c8dbd10955d28bed40628a16d5a",
+  "metrics.json": "4a0b4a91719bbb4b3760b40439a0fc8604821b5c257daa64a9db263c9294a643",
+  "progress.log": "aa4b6569150332f7295ee7ba51ae7825be27c26d019a0abfb3142b5f303abe3e",
+  "scikit-learn_scikit-learn-2023-12-18.json": "f0e6c78ebc001385ea86cd7fc0e3639f70adb7f21a547176ebfe79a76219f551",
+  "scikit-learn_scikit-learn-2024-03-11.json": "2c08c56ce05f2edb9d21054442e971dd5c45ebf8ff7d663f7443c4315307a678",
+  "scikit-learn_scikit-learn-2024-07-01.json": "59b41960840d07daa2e5e0ef6340a4351f7f944c41b3c4dea05073eabdb5b5e9"
+}

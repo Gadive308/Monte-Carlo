@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "repo": "scikit-learn/scikit-learn",
+      "origin": "2023-08-28",
+      "B": 5,
+      "status": "insufficient_history"
+    },
+    {
+      "repo": "scikit-learn/scikit-learn",
+      "origin": "2023-08-28",
+      "B": 10,
+      "status": "insufficient_history"
+    },
+    {
+      "repo": "scikit-learn/scikit-learn",
+      "origin": "2023-08-28",
+      "B": 20,
+      "status": "insufficient_history"
+    }
+  ],
+  "sha256": "c335c96a613e24444fe611f53939132bcbc0052f53d1bb04c979d029850bd586"
+}

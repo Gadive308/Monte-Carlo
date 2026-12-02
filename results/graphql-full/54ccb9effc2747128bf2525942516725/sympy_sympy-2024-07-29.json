@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "repo": "sympy/sympy",
+      "origin": "2024-07-29",
+      "B": 5,
+      "status": "insufficient_history"
+    },
+    {
+      "repo": "sympy/sympy",
+      "origin": "2024-07-29",
+      "B": 10,
+      "status": "insufficient_history"
+    },
+    {
+      "repo": "sympy/sympy",
+      "origin": "2024-07-29",
+      "B": 20,
+      "status": "insufficient_history"
+    }
+  ],
+  "sha256": "0ef78841a476a4e2b1e467c174eeb5ce7766c3c860865e1c1fe96b88c8ab7b17"
+}

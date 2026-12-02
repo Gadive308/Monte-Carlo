@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "status": "review_draft",
+  "baseline_note": "Fingerprints of supplied files; not an approval record. Do not refresh without human review.",
+  "baseline_sha256": {
+    "docs/experimental-protocol.md": "0076bc69473bdff7aa711b02d2fdfb590671d45f9a76a13770a31860322dbd29",
+    "config/experiment.json": "bd6bdc737246f412d8ffca6bee3c215eb897b3a39acd40f7047f3ea21dcf12d4",
+    "config/pilot.json": "ba5e3f78ad4d72b5a0079733f1636e1d6698bcc491045facc33a96b8dd77831a"
+  },
+  "research_stage": {
+    "reported_completed": 7,
+    "step8": "blocked",
+    "reasons": [
+      "Project assignment coverage 5441/200151 requires a scientific decision",
+      "Review fixed-cohort duplicate handling",
+      "No authorized full experiment runner"
+    ]
+  },
+  "commands": [
+    "status",
+    "doctor",
+    "test",
+    "verify",
+    "reproduce-pilot",
+    "ready-step8"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "protocol_version": "1.0",
+  "approval_state": "protocol_approved",
+  "source": {
+    "release": "TAWOS 1.1",
+    "doi": "10.5522/04/21308124.v1",
+    "archive": "data/raw/TAWOS.sql.zip",
+    "sha256": "278984f788008c58d338e1f4aa195eae8e5b15b4153e51c247659ef8465917f7"
+  },
+  "event": {
+    "unit": "first_observed_qualifying_completion_per_issue_id",
+    "terminal_status": ["done", "closed", "resolved"],
+    "open_status_for_fixed_cohort": ["open", "reopened", "to do", "new", "in progress"],
+    "cancellation_labels": ["cancelled", "canceled", "won't do", "won't fix", "abandoned"],
+    "duplicate_labels": ["duplicate", "duplicate [3]"],
+    "accepted_resolution": ["fixed", "done", "complete", "completed", "implemented"],
+    "normalize": "trim_casefold_collapse_whitespace",
+    "same_timestamp": "atomic_per_issue",
+    "project_assignment": "documented_at_creation_or_dated_project_or_key_evidence",
+    "ambiguous": "quarantine_and_report",
+    "week_zero": "no_qualifying_event_in_observed_archived_week"
+  },
+  "calendar": {
+    "timezone": "UTC", "week_start": "Monday 00:00:00", "interval": "[start,end)",
+    "origin_grid_anchor": "2016-01-04", "origin_grid_end_exclusive": "2020-10-19",
+    "origin_stride_weeks": 4, "min_consecutive_history_weeks": 26,
+    "follow_up_weeks": 26
+  },
+  "targets": {
+    "sizes": [5, 10, 20], "primary": "next_B_first_completions_in_project",
+    "secondary": "fixed_open_issue_ids", "cohort_order": ["Creation_Date", "Issue.ID"],
+    "cohort_forecast_assumption": "all_future_capacity_goes_to_selected_issues_first"
+  },
+  "methods": {
+    "all_history": "iid_uniform_with_replacement",
+    "rolling_windows_weeks": [4, 8, 12, 16],
+    "baseline": "ceil_B_over_all_history_mean",
+    "weighted_sampling": false, "block_bootstrap_forecast": false
+  },
+  "simulation": {
+    "seed": 20261124, "iterations": 10000, "horizon_weeks": 104,
+    "seed_key": ["seed", "project_key", "origin_utc", "method", "B"],
+    "prng": "random.Random", "quantiles": [0.1, 0.5, 0.8, 0.9],
+    "quantile_rule": "order_statistic_ceil_p_times_n",
+    "beyond_horizon": "right_censored_not_clipped"
+  },
+  "evaluation": {
+    "mae_point": "P50_or_mean_baseline_time", "coverage_levels": [0.5, 0.8, 0.9],
+    "central_interval": [0.1, 0.9], "strata": ["project", "origin_year", "past_throughput_cv"],
+    "cv_window_weeks": 8, "cv_thresholds": [0.5, 1.0],
+    "level_shift": {"recent_weeks": 4, "preceding_weeks": 12, "relative_threshold": 0.5},
+    "aggregation": ["paired_origins", "equal_weight_projects"],
+    "unknown_outcomes": "counts_and_coverage_bounds",
+    "stability": "per_project_year_and_nonoverlapping_28_week_grid"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": "1.1",
+  "population": "observed-inventory-v1.1",
+  "backup_sha256": "a5b9bfdbe18a6d26b9d2a858b4ebe158ece32398cc4bef448954f5e2cd3dc62f",
+  "conditional_replay": "results/graphql-qa/9a8c5afa89c041be89be4f14d701c11c/verified/conditional-replay.json",
+  "files": {
+    "docs/research-review/protocol-1.1.md": "bcc92df9ad493ef5b40b8bf3bcf09406ac36853b94d4c8e40c7657732e2799ad",
+    "config/experiment.json": "bd6bdc737246f412d8ffca6bee3c215eb897b3a39acd40f7047f3ea21dcf12d4",
+    "results/graphql-qa/9a8c5afa89c041be89be4f14d701c11c/verified/conditional-replay.json": "546fdd021993f56e80f5920a8dd13007341f380b5962ca4c28c193b269e45b06"
+  }
+}

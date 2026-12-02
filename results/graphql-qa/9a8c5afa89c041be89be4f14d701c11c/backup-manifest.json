@@ -1,0 +1,9 @@
+{
+  "utc": "2026-11-25T06:26:59.108760+00:00",
+  "source": "F:\\Project\\qlda\\results\\graphql-batch-data\\pages.sqlite",
+  "source_sha256": "d2767d79aea2a47e2447646dc690866fffed9771a3db7b4b4823ddcfef90a65f",
+  "backup_sha256": "a5b9bfdbe18a6d26b9d2a858b4ebe158ece32398cc4bef448954f5e2cd3dc62f",
+  "backup_bytes": 178491392,
+  "integrity_check": "ok",
+  "log_last": "2026-11-25T06:20:20.814676+00:00 COLLECTION_COMPLETE (observed inventory only)"
+}

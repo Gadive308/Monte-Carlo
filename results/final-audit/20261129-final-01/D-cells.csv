@@ -1,0 +1,419 @@
+﻿table,page,row,column,printed,computed,match
+16,57,Số repository,1,6,6,True
+16,57,Tổng số issue trong inventory,1,85.965,85965,True
+16,57,Issue được tạo trước năm 2023,1,74.749,74749,True
+16,57,Issue được tạo trong năm 2023–2024,1,11.216,11216,True
+16,57,Số tuần quan sát,1,104,104,True
+16,57,Số ô repository–tuần theo thiết kế,1,624,624,True
+18,61,Ô repository–tuần đủ điều kiện sử dụng,1,567,567,True
+18,61,Ô repository–tuần đủ điều kiện sử dụng,2,"90,87%",90.86538461538461,True
+18,61,Ô repository–tuần thiếu dữ liệu,1,57,57,True
+18,61,Ô repository–tuần thiếu dữ liệu,2,"9,13%",9.134615384615385,True
+18,61,Tổng cộng,1,624,624,True
+18,61,Tổng cộng,2,100%,100.0,True
+19,61,Matplotlib,1,20,20,True
+19,61,Matplotlib,2,9,9,True
+19,61,Matplotlib,3,45%,45.0,True
+20,62,Matplotlib,1,91,91,True
+20,62,Matplotlib,2,1.012,1012,True
+20,62,Matplotlib,3,"11,12",11.12087912087912,True
+20,62,Matplotlib,4,"10,00",10,True
+20,62,Matplotlib,5,"6,20",6.196126341895305,True
+20,62,Matplotlib,6,"0,557",0.5571615584115344,True
+19,61,NumPy,1,20,20,True
+19,61,NumPy,2,11,11,True
+19,61,NumPy,3,55%,55.0,True
+20,62,NumPy,1,90,90,True
+20,62,NumPy,2,1.305,1305,True
+20,62,NumPy,3,"14,50",14.5,True
+20,62,NumPy,4,"13,00",13.0,True
+20,62,NumPy,5,"7,43",7.433034373659253,True
+20,62,NumPy,6,"0,513",0.5126230602523623,True
+19,61,Pandas,1,20,20,True
+19,61,Pandas,2,14,14,True
+19,61,Pandas,3,70%,70.0,True
+20,62,Pandas,1,100,100,True
+20,62,Pandas,2,3.232,3232,True
+20,62,Pandas,3,"32,32",32.32,True
+20,62,Pandas,4,"25,50",25.5,True
+20,62,Pandas,5,"22,46",22.46235962671776,True
+20,62,Pandas,6,"0,695",0.6949987508266634,True
+19,61,Scikit-learn,1,20,20,True
+19,61,Scikit-learn,2,14,14,True
+19,61,Scikit-learn,3,70%,70.0,True
+20,62,Scikit-learn,1,103,103,True
+20,62,Scikit-learn,2,1.257,1257,True
+20,62,Scikit-learn,3,"12,20",12.20388349514563,True
+20,62,Scikit-learn,4,"12,00",12,True
+20,62,Scikit-learn,5,"5,34",5.337828407033283,True
+20,62,Scikit-learn,6,"0,437",0.43738768967734937,True
+19,61,SciPy,1,20,20,True
+19,61,SciPy,2,11,11,True
+19,61,SciPy,3,55%,55.0,True
+20,62,SciPy,1,87,87,True
+20,62,SciPy,2,1.151,1151,True
+20,62,SciPy,3,"13,23",13.229885057471265,True
+20,62,SciPy,4,"13,00",13,True
+20,62,SciPy,5,"5,04",5.04394743568117,True
+20,62,SciPy,6,"0,381",0.38125406333993206,True
+19,61,SymPy,1,20,20,True
+19,61,SymPy,2,11,11,True
+19,61,SymPy,3,55%,55.0,True
+20,62,SymPy,1,96,96,True
+20,62,SymPy,2,652,652,True
+20,62,SymPy,3,"6,79",6.791666666666667,True
+20,62,SymPy,4,"6,00",6.0,True
+20,62,SymPy,5,"3,75",3.746989532352013,True
+20,62,SymPy,6,"0,552",0.5517039802236092,True
+19,61,Tổng cộng,1,120,120,True
+19,61,Tổng cộng,2,70,70,True
+19,61,Tổng cộng,3,"58,33%",58.333333333333336,True
+21,66,5,1,70,70,True
+21,66,5,2,69,69,True
+21,66,5,3,1,1,True
+21,66,5,4,420,420,True
+36,83,5,1,64,64,True
+36,83,5,2,69,69,True
+36,83,5,3,"92,75%",92.7536231884058,True
+21,66,10,1,70,70,True
+21,66,10,2,69,69,True
+21,66,10,3,1,1,True
+21,66,10,4,420,420,True
+36,83,10,1,49,49,True
+36,83,10,2,69,69,True
+36,83,10,3,"71,01%",71.01449275362319,True
+21,66,20,1,70,70,True
+21,66,20,2,68,68,True
+21,66,20,3,2,2,True
+21,66,20,4,420,420,True
+36,83,20,1,16,16,True
+36,83,20,2,68,68,True
+36,83,20,3,"23,53%",23.529411764705884,True
+21,66,Tổng cộng,1,210,210,True
+21,66,Tổng cộng,2,206,206,True
+21,66,Tổng cộng,3,4,4,True
+21,66,Tổng cộng,4,1.260,1260,True
+22,67,Historical Mean,1,"0,098",0.09764309764309764,True
+22,67,Historical Mean,2,"0,240",0.23953823953823952,True
+22,67,Historical Mean,3,"0,438",0.4375809375809376,True
+29,75,Historical Mean,1,"0,442",0.44191919191919193,True
+29,75,Historical Mean,2,"0,375",0.375,True
+30,76,Historical Mean,1,"0,472",0.4722222222222222,True
+30,76,Historical Mean,2,"0,100",0.1,True
+30,76,Historical Mean,3,"1,000",1,True
+31,78,Historical Mean,1,"0,000",0,True
+31,78,Historical Mean,2,"0,000",0,True
+31,78,Historical Mean,3,"0,417",0.4166666666666667,True
+33,80,Historical Mean,1,"0,710",0.7095238095238096,True
+33,80,Historical Mean,2,"0,403",0.4027777777777778,True
+34,81,Historical Mean,1,3,3,True
+34,81,Historical Mean,2,–,–,True
+34,81,Historical Mean,3,–,–,True
+34,81,Historical Mean,4,4,4,True
+35,82,Historical Mean,1,2,2,True
+35,82,Historical Mean,2,–,–,True
+35,82,Historical Mean,3,–,–,True
+35,82,Historical Mean,4,>2,>2,True
+22,67,MC All-history,1,"0,098",0.09764309764309764,True
+22,67,MC All-history,2,"0,240",0.23953823953823952,True
+22,67,MC All-history,3,"0,468",0.4678839678839679,True
+29,75,MC All-history,1,"0,472",0.4722222222222222,True
+29,75,MC All-history,2,"0,375",0.375,True
+30,76,MC All-history,1,"0,491",0.49074074074074076,True
+30,76,MC All-history,2,"0,200",0.2,True
+30,76,MC All-history,3,"1,000",1,True
+31,78,MC All-history,1,"0,000",0,True
+31,78,MC All-history,2,"0,000",0,True
+31,78,MC All-history,3,"0,417",0.4166666666666667,True
+33,80,MC All-history,1,"0,776",0.7761904761904762,True
+33,80,MC All-history,2,"0,403",0.4027777777777778,True
+23,70,5 MC All-history,1,"92,09",92.08754208754209,True
+23,70,5 MC All-history,2,"96,63",96.63299663299662,True
+23,70,5 MC All-history,3,"96,63",96.63299663299662,True
+26,72,5 MC All-history,1,"0,049",0.04882154882154882,True
+26,72,5 MC All-history,2,"0,066",0.06599326599326599,True
+26,72,5 MC All-history,3,"0,059",0.05909090909090909,True
+23,70,10 MC All-history,1,"79,41",79.4131794131794,True
+23,70,10 MC All-history,2,"93,60",93.60269360269359,True
+23,70,10 MC All-history,3,"98,15",98.14814814814815,True
+26,72,10 MC All-history,1,"0,120",0.11976911976911976,True
+26,72,10 MC All-history,2,"0,137",0.13694083694083692,True
+26,72,10 MC All-history,3,"0,081",0.0809283309283309,True
+23,70,20 MC All-history,1,"73,35",73.34887334887334,True
+23,70,20 MC All-history,2,"85,34",85.34058534058533,True
+23,70,20 MC All-history,3,"94,30",94.30199430199431,True
+26,72,20 MC All-history,1,"0,234",0.23394198394198396,True
+26,72,20 MC All-history,2,"0,239",0.23895363895363894,True
+26,72,20 MC All-history,3,"0,127",0.1268971768971769,True
+27,73,MC All-history,1,"0,167",0.16666666666666666,True
+27,73,MC All-history,2,"1,000",1.0,True
+27,73,MC All-history,3,"1,333",1.3333333333333333,True
+34,81,MC All-history,1,3,3,True
+34,81,MC All-history,2,4,4,True
+34,81,MC All-history,3,5,5,True
+34,81,MC All-history,4,4,4,True
+35,82,MC All-history,1,2,2,True
+35,82,MC All-history,2,3,3,True
+35,82,MC All-history,3,3,3,True
+35,82,MC All-history,4,>2,>2,True
+22,67,MC Rolling 4,1,"0,143",0.14321789321789322,True
+22,67,MC Rolling 4,2,"0,361",0.360990860990861,True
+22,67,MC Rolling 4,3,"0,521",0.5214970214970215,True
+29,75,MC Rolling 4,1,"0,482",0.48169191919191917,True
+29,75,MC Rolling 4,2,"0,875",0.875,True
+30,76,MC Rolling 4,1,"0,512",0.5115740740740741,True
+30,76,MC Rolling 4,2,"0,300",0.3,True
+30,76,MC Rolling 4,3,"2,000",2,True
+31,78,MC Rolling 4,1,"0,167",0.16666666666666666,True
+31,78,MC Rolling 4,2,"0,250",0.25,True
+31,78,MC Rolling 4,3,"0,500",0.5,True
+33,80,MC Rolling 4,1,"0,562",0.5619047619047619,True
+33,80,MC Rolling 4,2,"0,694",0.6944444444444444,True
+23,70,5 MC Rolling 4,1,"92,09",92.08754208754209,True
+23,70,5 MC Rolling 4,2,"93,60",93.60269360269359,True
+23,70,5 MC Rolling 4,3,"93,60",93.60269360269359,True
+26,72,5 MC Rolling 4,1,"0,072",0.07160894660894661,True
+26,72,5 MC Rolling 4,2,"0,104",0.10411255411255411,True
+26,72,5 MC Rolling 4,3,"0,095",0.09515392015392014,True
+23,70,10 MC Rolling 4,1,"80,60",80.6036556036556,True
+23,70,10 MC Rolling 4,2,"92,41",92.41221741221742,True
+23,70,10 MC Rolling 4,3,"92,41",92.41221741221742,True
+26,72,10 MC Rolling 4,1,"0,180",0.1804954304954305,True
+26,72,10 MC Rolling 4,2,"0,146",0.14639249639249638,True
+26,72,10 MC Rolling 4,3,"0,120",0.1199134199134199,True
+23,70,20 MC Rolling 4,1,"78,57",78.56772856772857,True
+23,70,20 MC Rolling 4,2,"87,19",87.19243719243718,True
+23,70,20 MC Rolling 4,3,"87,19",87.19243719243718,True
+26,72,20 MC Rolling 4,1,"0,261",0.26074851074851074,True
+26,72,20 MC Rolling 4,2,"0,250",0.24952084952084952,True
+26,72,20 MC Rolling 4,3,"0,191",0.19136234136234134,True
+27,73,MC Rolling 4,1,"0,167",0.16666666666666666,True
+27,73,MC Rolling 4,2,"0,833",0.8333333333333334,True
+27,73,MC Rolling 4,3,"1,083",1.0833333333333333,True
+34,81,MC Rolling 4,1,3,3,True
+34,81,MC Rolling 4,2,3,3,True
+34,81,MC Rolling 4,3,3,3,True
+34,81,MC Rolling 4,4,4,4,True
+35,82,MC Rolling 4,1,3,3,True
+35,82,MC Rolling 4,2,4,4,True
+35,82,MC Rolling 4,3,5,5,True
+35,82,MC Rolling 4,4,>2,>2,True
+22,67,MC Rolling 8,1,"0,098",0.09764309764309764,True
+22,67,MC Rolling 8,2,"0,258",0.25805675805675804,True
+22,67,MC Rolling 8,3,"0,398",0.3982128982128982,True
+29,75,MC Rolling 8,1,"0,406",0.4059343434343434,True
+29,75,MC Rolling 8,2,"0,250",0.25,True
+30,76,MC Rolling 8,1,"0,428",0.42824074074074076,True
+30,76,MC Rolling 8,2,"0,200",0.2,True
+30,76,MC Rolling 8,3,"0,000",0,True
+31,78,MC Rolling 8,1,"0,000",0,True
+31,78,MC Rolling 8,2,"0,167",0.16666666666666666,True
+31,78,MC Rolling 8,3,"0,417",0.4166666666666667,True
+33,80,MC Rolling 8,1,"0,595",0.5952380952380952,True
+33,80,MC Rolling 8,2,"0,458",0.4583333333333333,True
+23,70,5 MC Rolling 8,1,"92,09",92.08754208754209,True
+23,70,5 MC Rolling 8,2,"93,60",93.60269360269359,True
+23,70,5 MC Rolling 8,3,"96,63",96.63299663299662,True
+26,72,5 MC Rolling 8,1,"0,049",0.04882154882154882,True
+26,72,5 MC Rolling 8,2,"0,096",0.09634439634439634,True
+26,72,5 MC Rolling 8,3,"0,073",0.07329244829244828,True
+23,70,10 MC Rolling 8,1,"83,63",83.63395863395864,True
+23,70,10 MC Rolling 8,2,"88,19",88.19143819143818,True
+23,70,10 MC Rolling 8,3,"95,12",95.1178451178451,True
+26,72,10 MC Rolling 8,1,"0,129",0.12902837902837902,True
+26,72,10 MC Rolling 8,2,"0,194",0.194011544011544,True
+26,72,10 MC Rolling 8,3,"0,103",0.10313852813852813,True
+23,70,20 MC Rolling 8,1,"80,08",80.08288008288008,True
+23,70,20 MC Rolling 8,2,"88,24",88.24138824138824,True
+23,70,20 MC Rolling 8,3,"92,79",92.78684278684278,True
+26,72,20 MC Rolling 8,1,"0,199",0.1991064491064491,True
+26,72,20 MC Rolling 8,2,"0,201",0.2013209013209013,True
+26,72,20 MC Rolling 8,3,"0,137",0.13717948717948716,True
+27,73,MC Rolling 8,1,"0,167",0.16666666666666666,True
+27,73,MC Rolling 8,2,"0,833",0.8333333333333334,True
+27,73,MC Rolling 8,3,"1,333",1.3333333333333333,True
+34,81,MC Rolling 8,1,3,3,True
+34,81,MC Rolling 8,2,3,3,True
+34,81,MC Rolling 8,3,4,4,True
+34,81,MC Rolling 8,4,4,4,True
+35,82,MC Rolling 8,1,2,2,True
+35,82,MC Rolling 8,2,3,3,True
+35,82,MC Rolling 8,3,4,4,True
+35,82,MC Rolling 8,4,>2,>2,True
+22,67,MC Rolling 12,1,"0,098",0.09764309764309764,True
+22,67,MC Rolling 12,2,"0,304",0.30363155363155364,True
+22,67,MC Rolling 12,3,"0,465",0.4645169645169645,True
+29,75,MC Rolling 12,1,"0,487",0.48737373737373735,True
+29,75,MC Rolling 12,2,"0,125",0.125,True
+30,76,MC Rolling 12,1,"0,491",0.49074074074074076,True
+30,76,MC Rolling 12,2,"0,300",0.3,True
+30,76,MC Rolling 12,3,"0,000",0,True
+31,78,MC Rolling 12,1,"0,000",0,True
+31,78,MC Rolling 12,2,"0,333",0.3333333333333333,True
+31,78,MC Rolling 12,3,"0,500",0.5,True
+33,80,MC Rolling 12,1,"0,719",0.719047619047619,True
+33,80,MC Rolling 12,2,"0,458",0.4583333333333333,True
+23,70,5 MC Rolling 12,1,"92,09",92.08754208754209,True
+23,70,5 MC Rolling 12,2,"95,12",95.1178451178451,True
+23,70,5 MC Rolling 12,3,"95,12",95.1178451178451,True
+26,72,5 MC Rolling 12,1,"0,049",0.04882154882154882,True
+26,72,5 MC Rolling 12,2,"0,069",0.06902356902356901,True
+26,72,5 MC Rolling 12,3,"0,083",0.08303270803270803,True
+23,70,10 MC Rolling 12,1,"80,93",80.92833092833092,True
+23,70,10 MC Rolling 12,2,"90,57",90.57239057239057,True
+23,70,10 MC Rolling 12,3,"92,09",92.08754208754209,True
+26,72,10 MC Rolling 12,1,"0,152",0.15181577681577682,True
+26,72,10 MC Rolling 12,2,"0,154",0.15435305435305435,True
+26,72,10 MC Rolling 12,3,"0,133",0.1331168831168831,True
+23,70,20 MC Rolling 12,1,"78,23",78.23102823102823,True
+23,70,20 MC Rolling 12,2,"85,91",85.91038591038591,True
+23,70,20 MC Rolling 12,3,"95,35",95.35094535094535,True
+26,72,20 MC Rolling 12,1,"0,232",0.23225848225848225,True
+26,72,20 MC Rolling 12,2,"0,214",0.21390831390831389,True
+26,72,20 MC Rolling 12,3,"0,129",0.12904687904687903,True
+27,73,MC Rolling 12,1,"0,167",0.16666666666666666,True
+27,73,MC Rolling 12,2,"0,833",0.8333333333333334,True
+27,73,MC Rolling 12,3,"1,250",1.25,True
+34,81,MC Rolling 12,1,3,3,True
+34,81,MC Rolling 12,2,4,4,True
+34,81,MC Rolling 12,3,4,4,True
+34,81,MC Rolling 12,4,4,4,True
+35,82,MC Rolling 12,1,2,2,True
+35,82,MC Rolling 12,2,3,3,True
+35,82,MC Rolling 12,3,3,3,True
+35,82,MC Rolling 12,4,>2,>2,True
+22,67,MC Rolling 16,1,"0,098",0.09764309764309764,True
+22,67,MC Rolling 16,2,"0,319",0.3187830687830688,True
+22,67,MC Rolling 16,3,"0,483",0.48303548303548305,True
+29,75,MC Rolling 16,1,"0,508",0.5082070707070707,True
+29,75,MC Rolling 16,2,"0,125",0.125,True
+30,76,MC Rolling 16,1,"0,512",0.5115740740740741,True
+30,76,MC Rolling 16,2,"0,300",0.3,True
+30,76,MC Rolling 16,3,"0,000",0,True
+31,78,MC Rolling 16,1,"0,000",0,True
+31,78,MC Rolling 16,2,"0,333",0.3333333333333333,True
+31,78,MC Rolling 16,3,"0,500",0.5,True
+33,80,MC Rolling 16,1,"0,710",0.7095238095238096,True
+33,80,MC Rolling 16,2,"0,486",0.4861111111111111,True
+23,70,5 MC Rolling 16,1,"92,09",92.08754208754209,True
+23,70,5 MC Rolling 16,2,"92,09",92.08754208754209,True
+23,70,5 MC Rolling 16,3,"96,63",96.63299663299662,True
+26,72,5 MC Rolling 16,1,"0,049",0.04882154882154882,True
+26,72,5 MC Rolling 16,2,"0,096",0.0962962962962963,True
+26,72,5 MC Rolling 16,3,"0,072",0.0721019721019721,True
+23,70,10 MC Rolling 16,1,"80,93",80.92833092833092,True
+23,70,10 MC Rolling 16,2,"87,87",87.86676286676287,True
+23,70,10 MC Rolling 16,3,"93,60",93.60269360269359,True
+26,72,10 MC Rolling 16,1,"0,159",0.1593915343915344,True
+26,72,10 MC Rolling 16,2,"0,175",0.17467532467532465,True
+26,72,10 MC Rolling 16,3,"0,119",0.11880711880711879,True
+23,70,20 MC Rolling 16,1,"76,72",76.71587671587672,True
+23,70,20 MC Rolling 16,2,"89,99",89.98963998964,True
+23,70,20 MC Rolling 16,3,"95,35",95.35094535094535,True
+26,72,20 MC Rolling 16,1,"0,242",0.24151774151774152,True
+26,72,20 MC Rolling 16,2,"0,178",0.17803677803677803,True
+26,72,20 MC Rolling 16,3,"0,126",0.12614607614607612,True
+27,73,MC Rolling 16,1,"0,167",0.16666666666666666,True
+27,73,MC Rolling 16,2,"1,000",1.0,True
+27,73,MC Rolling 16,3,"1,250",1.25,True
+34,81,MC Rolling 16,1,3,3,True
+34,81,MC Rolling 16,2,4,4,True
+34,81,MC Rolling 16,3,5,5,True
+34,81,MC Rolling 16,4,4,4,True
+35,82,MC Rolling 16,1,2,2,True
+35,82,MC Rolling 16,2,3,3,True
+35,82,MC Rolling 16,3,3,3,True
+35,82,MC Rolling 16,4,>2,>2,True
+24,71,P50,1,"+22,62",22.616272616272614,True
+24,71,P50,2,"+42,09",42.08754208754208,True
+24,71,P80,1,"+5,34",5.340585340585338,True
+24,71,P80,2,"+16,63",16.632996632996626,True
+24,71,P90,1,"-2,81",-2.8075628075628094,True
+24,71,P90,2,"+8,15",8.148148148148145,True
+25,71,MC All-history P80,1,"85,34",85.34058534058533,True
+25,71,MC All-history P80,2,"83,42",83.41750841750842,True
+25,71,MC All-history P80,3,"85,80",85.7984607984608,True
+25,71,MC Rolling 4 P90,1,"87,19",87.19243719243718,True
+25,71,MC Rolling 4 P90,2,"85,27",85.26936026936028,True
+25,71,MC Rolling 4 P90,3,"87,65",87.65031265031264,True
+28,75,CV Thấp,1,62,62,True
+28,75,CV Thấp,2,"88,57%",88.57142857142857,True
+28,75,CV Thấp,3,6,6,True
+28,75,CV Trung bình,1,8,8,True
+28,75,CV Trung bình,2,"11,43%",11.428571428571429,True
+28,75,CV Trung bình,3,4,4,True
+28,75,CV Cao,1,0,0,True
+28,75,CV Cao,2,"0,00%",0.0,True
+28,75,CV Cao,3,0,0,True
+28,75,CV Throughput bằng 0,1,0,0,True
+28,75,CV Throughput bằng 0,2,"0,00%",0.0,True
+28,75,CV Throughput bằng 0,3,0,0,True
+28,75,Level Shift Ổn định,1,61,61,True
+28,75,Level Shift Ổn định,2,"87,14%",87.14285714285714,True
+28,75,Level Shift Ổn định,3,6,6,True
+28,75,Level Shift Tăng,1,8,8,True
+28,75,Level Shift Tăng,2,"11,43%",11.428571428571429,True
+28,75,Level Shift Tăng,3,5,5,True
+28,75,Level Shift Giảm,1,1,1,True
+28,75,Level Shift Giảm,2,"1,43%",1.4285714285714286,True
+28,75,Level Shift Giảm,3,1,1,True
+28,75,Level Shift Cả hai mức bằng 0,1,0,0,True
+28,75,Level Shift Cả hai mức bằng 0,2,"0,00%",0.0,True
+28,75,Level Shift Cả hai mức bằng 0,3,0,0,True
+28,75,Level Shift Tăng từ 0,1,0,0,True
+28,75,Level Shift Tăng từ 0,2,"0,00%",0.0,True
+28,75,Level Shift Tăng từ 0,3,0,0,True
+22,67,Số trường hợp đánh giá,1,69/70,69/70,True
+22,67,Số trường hợp đánh giá,2,69/70,69/70,True
+22,67,Số trường hợp đánh giá,3,68/70,68/70,True
+22,67,Số repository đóng góp,1,6,6,True
+22,67,Số repository đóng góp,2,6,6,True
+22,67,Số repository đóng góp,3,6,6,True
+29,75,Số trường hợp đánh giá,1,61/62,61/62,True
+29,75,Số trường hợp đánh giá,2,7/8,7/8,True
+29,75,Số repository đóng góp,1,6,6,True
+29,75,Số repository đóng góp,2,4,4,True
+30,76,Số trường hợp đánh giá,1,59/61,59/61,True
+30,76,Số trường hợp đánh giá,2,8/8,8/8,True
+30,76,Số trường hợp đánh giá,3,1/1,1/1,True
+30,76,Số repository đóng góp,1,6,6,True
+30,76,Số repository đóng góp,2,5,5,True
+30,76,Số repository đóng góp,3,1,1,True
+31,78,Số trường hợp đánh giá,1,10/10,10/10,True
+31,78,Số trường hợp đánh giá,2,10/10,10/10,True
+31,78,Số trường hợp đánh giá,3,10/10,10/10,True
+31,78,Số repository đóng góp,1,6,6,True
+31,78,Số repository đóng góp,2,6,6,True
+31,78,Số repository đóng góp,3,6,6,True
+33,80,Số trường hợp đánh giá,1,32/32,32/32,True
+33,80,Số trường hợp đánh giá,2,36/38,36/38,True
+33,80,Số repository đóng góp,1,6,6,True
+33,80,Số repository đóng góp,2,6,6,True
+32,79,Matplotlib,1,"0,556",0.5555555555555556,True
+32,79,Matplotlib,2,"0,333",0.3333333333333333,True
+32,79,Matplotlib,3,"0,556",0.5555555555555556,True
+32,79,Matplotlib,4,9/9,9/9,True
+32,79,NumPy,1,"0,273",0.2727272727272727,True
+32,79,NumPy,2,"0,364",0.36363636363636365,True
+32,79,NumPy,3,"0,273",0.2727272727272727,True
+32,79,NumPy,4,11/11,11/11,True
+32,79,Pandas,1,"0,154",0.15384615384615385,True
+32,79,Pandas,2,"0,154",0.15384615384615385,True
+32,79,Pandas,3,"0,154",0.15384615384615385,True
+32,79,Pandas,4,13/14,13/14,True
+32,79,Scikit-learn,1,"0,462",0.46153846153846156,True
+32,79,Scikit-learn,2,"0,538",0.5384615384615384,True
+32,79,Scikit-learn,3,"0,462",0.46153846153846156,True
+32,79,Scikit-learn,4,13/14,13/14,True
+32,79,SciPy,1,"0,455",0.45454545454545453,True
+32,79,SciPy,2,"0,364",0.36363636363636365,True
+32,79,SciPy,3,"0,455",0.45454545454545453,True
+32,79,SciPy,4,11/11,11/11,True
+32,79,SymPy,1,"0,909",0.9090909090909091,True
+32,79,SymPy,2,"0,636",0.6363636363636364,True
+32,79,SymPy,3,"0,727",0.7272727272727273,True
+32,79,SymPy,4,11/11,11/11,True
+32,79,Tổng hợp đều,1,"0,468",0.4678839678839679,True
+32,79,Tổng hợp đều,2,"0,398",0.3982128982128982,True
+32,79,Tổng hợp đều,3,"0,438",0.4375809375809376,True
+32,79,Tổng hợp đều,4,68/70,68/70,True

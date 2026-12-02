@@ -1,0 +1,106 @@
+{
+  "repo": {
+    "matplotlib/matplotlib": {
+      "inventory": 10628,
+      "valid": 91,
+      "volume": 1012,
+      "zeros": 0,
+      "history": 9,
+      "pilot": [
+        "2023-07-03",
+        "2023-07-31",
+        "2023-08-28"
+      ]
+    },
+    "numpy/numpy": {
+      "inventory": 13005,
+      "valid": 90,
+      "volume": 1305,
+      "zeros": 0,
+      "history": 11,
+      "pilot": [
+        "2023-07-03",
+        "2023-07-31",
+        "2023-08-28",
+        "2023-09-25",
+        "2023-10-23"
+      ]
+    },
+    "pandas-dev/pandas": {
+      "inventory": 27094,
+      "valid": 100,
+      "volume": 3232,
+      "zeros": 0,
+      "history": 14,
+      "pilot": [
+        "2023-07-03",
+        "2023-07-31",
+        "2023-08-28",
+        "2023-09-25",
+        "2023-10-23",
+        "2023-11-20",
+        "2023-12-18"
+      ]
+    },
+    "scikit-learn/scikit-learn": {
+      "inventory": 11316,
+      "valid": 103,
+      "volume": 1257,
+      "zeros": 0,
+      "history": 14,
+      "pilot": [
+        "2023-12-18",
+        "2024-01-15",
+        "2024-02-12",
+        "2024-03-11",
+        "2024-04-08",
+        "2024-05-06",
+        "2024-06-03",
+        "2024-07-01"
+      ]
+    },
+    "scipy/scipy": {
+      "inventory": 10521,
+      "valid": 87,
+      "volume": 1151,
+      "zeros": 0,
+      "history": 11,
+      "pilot": [
+        "2023-08-28",
+        "2023-09-25",
+        "2023-10-23",
+        "2023-11-20"
+      ]
+    },
+    "sympy/sympy": {
+      "inventory": 13401,
+      "valid": 96,
+      "volume": 652,
+      "zeros": 1,
+      "history": 11,
+      "pilot": [
+        "2023-08-28",
+        "2023-09-25",
+        "2023-10-23",
+        "2023-11-20",
+        "2023-12-18"
+      ]
+    }
+  },
+  "years": {
+    "pre": 74749,
+    "2023": 6036,
+    "2024": 5180
+  },
+  "candidates": 9324,
+  "decisions": {
+    "candidate": 9324,
+    "ambiguous_timestamp": 85
+  },
+  "basis": {
+    "inventory_repo": 9324
+  },
+  "missing": 57,
+  "strict_verified": 0,
+  "strict_cells": 624
+}

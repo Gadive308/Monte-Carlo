@@ -1,0 +1,32 @@
+{
+  "data": {
+    "rateLimit": {
+      "cost": 1,
+      "remaining": 4992,
+      "resetAt": "2026-11-24T22:44:35Z"
+    },
+    "repository": {
+      "id": "MDEwOlJlcG9zaXRvcnkxMzg1MTIy",
+      "issue": {
+        "id": "I_kwDOABUios5wsoE9",
+        "number": 26734,
+        "createdAt": "2023-09-11T15:18:28Z",
+        "timelineItems": {
+          "pageInfo": {
+            "hasNextPage": false,
+            "endCursor": "Y3Vyc29yOnYyOpPPAAABjNBDQjABqzExMzgxMjk4NDA5"
+          },
+          "nodes": [
+            {
+              "__typename": "ClosedEvent",
+              "id": "CE_lADOABUios5wsoE9zwAAAAKmYNTp",
+              "createdAt": "2024-01-03T16:58:38Z",
+              "stateReason": "COMPLETED",
+              "duplicateOf": null
+            }
+          ]
+        }
+      }
+    }
+  }
+}

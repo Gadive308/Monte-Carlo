@@ -1,0 +1,7 @@
+﻿repo,2023,2024,both_zero,down,eligible,eligible28,from_zero,grid,grid28,high,low,mid,stable,up,zero
+matplotlib/matplotlib,7,2,0,1,9,2,0,20,3,0,8,1,8,0,0
+numpy/numpy,7,4,0,0,11,2,0,20,3,0,9,2,9,2,0
+pandas-dev/pandas,7,7,0,0,14,2,0,20,3,0,12,2,13,1,0
+scikit-learn/scikit-learn,1,13,0,0,14,2,0,20,3,0,11,3,13,1,0
+scipy/scipy,5,6,0,0,11,1,0,20,3,0,11,0,9,2,0
+sympy/sympy,5,6,0,0,11,1,0,20,3,0,11,0,9,2,0

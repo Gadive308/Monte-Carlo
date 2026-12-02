@@ -1,0 +1,23 @@
+{
+  "scope": "observed-inventory-v1.1",
+  "decision": "approved",
+  "authority": "User authorized manual Step 8 conditional on pilot reproduction and candidate reconciliation; both verified.",
+  "input": "results/graphql-weekly/54ccb9effc2747128bf2525942516725",
+  "comparison": "results/harness-runs/graphql11-d0faf36cc6174b2a8ddfd619ca801c25/comparison.json",
+  "sha256": {
+    "config/protocol-1.1.lock.json": "2f2ce7b3e43b465bbb7b17b18b6710b38b72dafb440af9436708883b6b8a4f20",
+    "results/graphql-weekly/54ccb9effc2747128bf2525942516725/manifest.json": "88bd17ead7c55b05bc740483ee04ed0952c1e61a32e947627c39b0ded1a999b9",
+    "results/harness-runs/graphql11-d0faf36cc6174b2a8ddfd619ca801c25/comparison.json": "3aebdf6bf40291a5389f460ae43d78480d8fb8e3ccba80aa0b6de572e195c0f9",
+    "scripts/run_graphql_volume.py": "df0f4ef2f4b0eba603b000dd37043f2d54341fd05bf35383084d32160b9383ce",
+    "src/forecast.py": "8d7b8f604e645f594f0e7a620a3d847883a9724670f6da49d135e9bbda6a1603",
+    "src/evaluation.py": "363f2ca7ea6b0ffb0e71c54b0f9dc226a304b486ab644a4090e2280a37bb2c30",
+    "src/volume_scores.py": "ff07a2d32886c9d992481f2546e3923ba8977bcca3f755dd868cf58e4b43d434",
+    "results/graphql-pilot/54ccb9effc2747128bf2525942516725/equal_repo.json": "f5060f91ecdfe81d9e967df591eb28adb00f7c8dbd10955d28bed40628a16d5a",
+    "results/graphql-pilot/54ccb9effc2747128bf2525942516725/metrics.json": "4a0b4a91719bbb4b3760b40439a0fc8604821b5c257daa64a9db263c9294a643",
+    "results/graphql-pilot/54ccb9effc2747128bf2525942516725/plan.json": "9962bcb31018d7a564211a9991ef1699a0d6b576ca1b56c8ba8374a19d979da2",
+    "results/graphql-pilot/54ccb9effc2747128bf2525942516725/progress.log": "aa4b6569150332f7295ee7ba51ae7825be27c26d019a0abfb3142b5f303abe3e",
+    "results/graphql-pilot/54ccb9effc2747128bf2525942516725/scikit-learn_scikit-learn-2023-12-18.json": "f0e6c78ebc001385ea86cd7fc0e3639f70adb7f21a547176ebfe79a76219f551",
+    "results/graphql-pilot/54ccb9effc2747128bf2525942516725/scikit-learn_scikit-learn-2024-03-11.json": "2c08c56ce05f2edb9d21054442e971dd5c45ebf8ff7d663f7443c4315307a678",
+    "results/graphql-pilot/54ccb9effc2747128bf2525942516725/scikit-learn_scikit-learn-2024-07-01.json": "59b41960840d07daa2e5e0ef6340a4351f7f944c41b3c4dea05073eabdb5b5e9"
+  }
+}

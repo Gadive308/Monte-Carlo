@@ -1,0 +1,9 @@
+{
+  "groups": 828,
+  "checks": {
+    "metrics": 39054,
+    "repo-strata": 44022,
+    "equal_repo": 2646,
+    "equal-repo": 2079
+  }
+}

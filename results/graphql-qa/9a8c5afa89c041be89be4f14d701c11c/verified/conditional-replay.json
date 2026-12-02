@@ -1,0 +1,301 @@
+{
+  "assumption": "Observed inventory; complete visible transfer history; retrospective only. Not QA certification.",
+  "repo": {
+    "matplotlib/matplotlib": {
+      "conditional_weeks": 91,
+      "conditional_hist": 9,
+      "conditional_pilot": 3
+    },
+    "numpy/numpy": {
+      "conditional_weeks": 90,
+      "conditional_hist": 11,
+      "conditional_pilot": 5
+    },
+    "pandas-dev/pandas": {
+      "conditional_weeks": 100,
+      "conditional_hist": 14,
+      "conditional_pilot": 7
+    },
+    "scikit-learn/scikit-learn": {
+      "conditional_weeks": 103,
+      "conditional_hist": 14,
+      "conditional_pilot": 8
+    },
+    "scipy/scipy": {
+      "conditional_weeks": 87,
+      "conditional_hist": 11,
+      "conditional_pilot": 4
+    },
+    "sympy/sympy": {
+      "conditional_weeks": 96,
+      "conditional_hist": 11,
+      "conditional_pilot": 5
+    }
+  },
+  "totals": {
+    "count": 9324,
+    "candidate_issues_with_move": 4
+  },
+  "transfers": [
+    {
+      "repo": "numpy/numpy",
+      "n": 16544,
+      "moves": [
+        [
+          "2020-06-09T15:01:42Z",
+          {
+            "id": "MDEwOlJlcG9zaXRvcnkxMTE3Mjg0OTI=",
+            "nameWithOwner": "numpy/numpy-stubs"
+          }
+        ]
+      ]
+    },
+    {
+      "repo": "numpy/numpy",
+      "n": 16545,
+      "moves": [
+        [
+          "2020-06-09T15:03:26Z",
+          {
+            "id": "MDEwOlJlcG9zaXRvcnkxMTE3Mjg0OTI=",
+            "nameWithOwner": "numpy/numpy-stubs"
+          }
+        ]
+      ]
+    },
+    {
+      "repo": "numpy/numpy",
+      "n": 16546,
+      "moves": [
+        [
+          "2020-06-09T15:16:07Z",
+          {
+            "id": "MDEwOlJlcG9zaXRvcnkxMTE3Mjg0OTI=",
+            "nameWithOwner": "numpy/numpy-stubs"
+          }
+        ]
+      ]
+    },
+    {
+      "repo": "numpy/numpy",
+      "n": 16547,
+      "moves": [
+        [
+          "2020-06-09T15:20:27Z",
+          {
+            "id": "MDEwOlJlcG9zaXRvcnkxMTE3Mjg0OTI=",
+            "nameWithOwner": "numpy/numpy-stubs"
+          }
+        ]
+      ]
+    },
+    {
+      "repo": "numpy/numpy",
+      "n": 16548,
+      "moves": [
+        [
+          "2020-06-09T15:25:35Z",
+          {
+            "id": "MDEwOlJlcG9zaXRvcnkxMTE3Mjg0OTI=",
+            "nameWithOwner": "numpy/numpy-stubs"
+          }
+        ]
+      ]
+    },
+    {
+      "repo": "numpy/numpy",
+      "n": 16549,
+      "moves": [
+        [
+          "2020-06-09T15:29:54Z",
+          {
+            "id": "MDEwOlJlcG9zaXRvcnkxMTE3Mjg0OTI=",
+            "nameWithOwner": "numpy/numpy-stubs"
+          }
+        ]
+      ]
+    },
+    {
+      "repo": "numpy/numpy",
+      "n": 22305,
+      "moves": [
+        [
+          "2022-09-17T13:08:58Z",
+          {
+            "id": "MDEwOlJlcG9zaXRvcnk5NjE0Mjc=",
+            "nameWithOwner": "numpy/numpy.org"
+          }
+        ]
+      ]
+    },
+    {
+      "repo": "numpy/numpy",
+      "n": 23291,
+      "moves": [
+        [
+          "2023-02-27T16:48:05Z",
+          {
+            "id": "MDEwOlJlcG9zaXRvcnk5NjE0Mjc=",
+            "nameWithOwner": "numpy/numpy.org"
+          }
+        ]
+      ]
+    },
+    {
+      "repo": "numpy/numpy",
+      "n": 28010,
+      "moves": [
+        [
+          "2024-12-16T01:13:57Z",
+          {
+            "id": "MDEwOlJlcG9zaXRvcnk5NjE0Mjc=",
+            "nameWithOwner": "numpy/numpy.org"
+          }
+        ]
+      ]
+    },
+    {
+      "repo": "pandas-dev/pandas",
+      "n": 34858,
+      "moves": [
+        [
+          "2020-06-18T07:54:10Z",
+          {
+            "id": "MDEwOlJlcG9zaXRvcnk2NjM5Mjg3OQ==",
+            "nameWithOwner": "wesm/pandas2"
+          }
+        ]
+      ]
+    },
+    {
+      "repo": "scipy/scipy",
+      "n": 11388,
+      "moves": [
+        [
+          "2020-01-20T09:10:52Z",
+          {
+            "id": "MDEwOlJlcG9zaXRvcnkxNDYwMzk1",
+            "nameWithOwner": "scipy/scipy.org"
+          }
+        ]
+      ]
+    },
+    {
+      "repo": "scipy/scipy",
+      "n": 11971,
+      "moves": [
+        [
+          "2020-04-29T15:22:13Z",
+          {
+            "id": "MDEwOlJlcG9zaXRvcnkxNDYwMzk1",
+            "nameWithOwner": "scipy/scipy.org"
+          }
+        ]
+      ]
+    },
+    {
+      "repo": "scipy/scipy",
+      "n": 15514,
+      "moves": [
+        [
+          "2022-02-03T07:57:06Z",
+          {
+            "id": "MDEwOlJlcG9zaXRvcnkxNDYwMzk1",
+            "nameWithOwner": "scipy/scipy.org"
+          }
+        ]
+      ]
+    },
+    {
+      "repo": "scipy/scipy",
+      "n": 15542,
+      "moves": [
+        [
+          "2022-02-07T12:00:02Z",
+          {
+            "id": "MDEwOlJlcG9zaXRvcnkxNDYwMzk1",
+            "nameWithOwner": "scipy/scipy.org"
+          }
+        ]
+      ]
+    },
+    {
+      "repo": "scipy/scipy",
+      "n": 16063,
+      "moves": [
+        [
+          "2022-04-28T13:17:18Z",
+          {
+            "id": "MDEwOlJlcG9zaXRvcnkxNDYwMzk1",
+            "nameWithOwner": "scipy/scipy.org"
+          }
+        ]
+      ]
+    },
+    {
+      "repo": "scipy/scipy",
+      "n": 18398,
+      "moves": [
+        [
+          "2023-05-02T11:01:58Z",
+          {
+            "id": "MDEwOlJlcG9zaXRvcnkxNDYwMzk1",
+            "nameWithOwner": "scipy/scipy.org"
+          }
+        ]
+      ]
+    },
+    {
+      "repo": "scipy/scipy",
+      "n": 21402,
+      "moves": [
+        [
+          "2024-08-15T22:10:59Z",
+          {
+            "id": "MDEwOlJlcG9zaXRvcnkxNDYwMzk1",
+            "nameWithOwner": "scipy/scipy.org"
+          }
+        ]
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "n": 19945,
+      "moves": [
+        [
+          "2020-08-10T19:06:55Z",
+          {
+            "id": "MDEwOlJlcG9zaXRvcnkxMDc2MTI5",
+            "nameWithOwner": "sympy/sympy_doc"
+          }
+        ]
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "n": 23556,
+      "moves": [
+        [
+          "2022-05-29T19:38:07Z",
+          {
+            "id": "MDEwOlJlcG9zaXRvcnk3NTQ3NDU=",
+            "nameWithOwner": "sympy/sympy.github.com"
+          }
+        ]
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "n": 27631,
+      "moves": [
+        [
+          "2025-02-21T05:22:17Z",
+          {
+            "id": "MDEwOlJlcG9zaXRvcnkxMDc2MTI5",
+            "nameWithOwner": "sympy/sympy_doc"
+          }
+        ]
+      ]
+    }
+  ]
+}

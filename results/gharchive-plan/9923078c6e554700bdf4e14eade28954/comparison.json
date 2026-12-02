@@ -1,0 +1,129 @@
+{
+  "numpy/numpy": {
+    "archive": {
+      "opened": 5,
+      "closed": 8
+    },
+    "repo_id": 908607,
+    "api_total": 8,
+    "incomplete": false,
+    "returned": 8,
+    "matched_numbers": 8,
+    "api_only": [],
+    "mirror_only": [],
+    "trace_issue": 24451,
+    "api_closes": [
+      "2024-01-03T19:20:08Z"
+    ],
+    "mirror_closes": [
+      "2024-01-03 19:20:08"
+    ]
+  },
+  "scipy/scipy": {
+    "archive": {
+      "closed": 19,
+      "opened": 15,
+      "reopened": 1
+    },
+    "repo_id": 1460385,
+    "api_total": 18,
+    "incomplete": false,
+    "returned": 18,
+    "matched_numbers": 18,
+    "api_only": [],
+    "mirror_only": [
+      19634
+    ],
+    "trace_issue": 1603,
+    "api_closes": [
+      "2024-01-04T20:18:14Z"
+    ],
+    "mirror_closes": [
+      "2024-01-04 20:18:15"
+    ]
+  },
+  "pandas-dev/pandas": {
+    "archive": {
+      "closed": 13,
+      "opened": 31
+    },
+    "repo_id": 858127,
+    "api_total": 16,
+    "incomplete": false,
+    "returned": 16,
+    "matched_numbers": 13,
+    "api_only": [
+      56728,
+      56676,
+      56652
+    ],
+    "mirror_only": [],
+    "trace_issue": 56728,
+    "api_closes": [
+      "2024-01-04T11:24:41Z"
+    ],
+    "mirror_closes": []
+  },
+  "matplotlib/matplotlib": {
+    "archive": {
+      "opened": 8,
+      "closed": 11,
+      "reopened": 2
+    },
+    "repo_id": 1385122,
+    "api_total": 12,
+    "incomplete": false,
+    "returned": 12,
+    "matched_numbers": 10,
+    "api_only": [
+      26734,
+      25967
+    ],
+    "mirror_only": [
+      19723
+    ],
+    "trace_issue": 26734,
+    "api_closes": [
+      "2024-01-03T16:58:38Z"
+    ],
+    "mirror_closes": []
+  },
+  "sympy/sympy": {
+    "archive": {
+      "closed": 10,
+      "opened": 8
+    },
+    "repo_id": 640534,
+    "api_total": 11,
+    "incomplete": false,
+    "returned": 11,
+    "matched_numbers": 10,
+    "api_only": [
+      26022
+    ],
+    "mirror_only": [],
+    "trace_issue": 26022,
+    "api_closes": [],
+    "mirror_closes": []
+  },
+  "scikit-learn/scikit-learn": {
+    "archive": {
+      "opened": 8,
+      "closed": 3
+    },
+    "repo_id": 843222,
+    "api_total": 3,
+    "incomplete": false,
+    "returned": 3,
+    "matched_numbers": 3,
+    "api_only": [],
+    "mirror_only": [],
+    "trace_issue": 2896,
+    "api_closes": [
+      "2024-01-04T15:26:44Z"
+    ],
+    "mirror_closes": [
+      "2024-01-04 15:26:45"
+    ]
+  }
+}

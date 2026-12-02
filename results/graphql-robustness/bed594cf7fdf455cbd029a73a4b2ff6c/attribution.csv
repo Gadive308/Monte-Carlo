@@ -1,0 +1,13 @@
+﻿repo,basis,decision,events
+matplotlib/matplotlib,inventory_repo,ambiguous_timestamp,21
+matplotlib/matplotlib,inventory_repo,candidate,1136
+numpy/numpy,inventory_repo,ambiguous_timestamp,29
+numpy/numpy,inventory_repo,candidate,1493
+pandas-dev/pandas,inventory_repo,ambiguous_timestamp,4
+pandas-dev/pandas,inventory_repo,candidate,3331
+scikit-learn/scikit-learn,inventory_repo,ambiguous_timestamp,1
+scikit-learn/scikit-learn,inventory_repo,candidate,1266
+scipy/scipy,inventory_repo,ambiguous_timestamp,20
+scipy/scipy,inventory_repo,candidate,1390
+sympy/sympy,inventory_repo,ambiguous_timestamp,10
+sympy/sympy,inventory_repo,candidate,708

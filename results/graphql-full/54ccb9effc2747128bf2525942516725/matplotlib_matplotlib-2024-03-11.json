@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "repo": "matplotlib/matplotlib",
+      "origin": "2024-03-11",
+      "B": 5,
+      "status": "insufficient_history"
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "origin": "2024-03-11",
+      "B": 10,
+      "status": "insufficient_history"
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "origin": "2024-03-11",
+      "B": 20,
+      "status": "insufficient_history"
+    }
+  ],
+  "sha256": "b8ae30621bebcb1e9852049584051734803af7f3754074d8eea90979ffb80641"
+}
