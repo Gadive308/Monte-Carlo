@@ -76,15 +76,3 @@ Hai hình gốc dạng PNG/PDF nằm trong results/report-eda. Lệnh thứ hai 
 70/120 mốc đủ lịch sử cho 210 ca repo–mốc–B. Có 206 ca quan sát được, 4 ca kiểm duyệt phải, tổng cộng 1.260 dòng dự báo. Với B=20, MAE trên lưới chính của Rolling 8, toàn lịch sử và Historical Mean lần lượt là 0,398, 0,468 và 0,438 tuần trên 68/70 mốc. Trên lưới 28 tuần, cả ba đạt 0,417 tuần trên 10 mốc. Coverage P80 của toàn lịch sử tại B=20 đạt 85,34% trên mẫu chung có thể chấm. Pinball P80 là 0,239 tuần.
 
 Các kết luận áp dụng cho throughput hồi cứu của inventory công khai, phụ thuộc lịch sử transfer nhìn thấy. Issue bị ẩn, xóa hoặc chuyển ra ngoài có thể vắng. Mẫu có 62 mốc CV thấp, 8 trung bình và 0 cao. Mốc 4 tuần có cửa sổ theo dõi chồng lấn. Kết quả mô tả thời gian đạt sản lượng và chưa xác lập ưu thế chung của một phương pháp. [Bảng độ vững và diễn giải](docs/research-review/graphql-robustness.md).
-## Đưa hồ sơ lên GitHub
-
-Chạy từ thư mục bàn giao. Thay URL bằng repository trống do tác giả tạo. Kiểm tra danh sách staged trước khi commit. Nếu nộp slide trong cùng repository, chép bản đã duyệt vào docs/slides.pdf trước khi chạy các lệnh này.
-
-~~~powershell
-git status --short
-git add .
-git diff --cached --stat
-git commit -m "Submit Monte Carlo throughput forecasting study"
-git remote add origin https://github.com/OWNER/REPOSITORY.git
-git push -u origin main
-~~~
